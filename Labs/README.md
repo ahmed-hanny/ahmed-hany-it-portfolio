@@ -2,6 +2,10 @@
 
 This folder contains hands-on technical labs completed as part of my IT Support and Systems Administration learning roadmap.
 
+## Completed labs
+
+- [Lab 01 — Observe Network Layers with Wireshark](Lab-01-Observe-Network-Layers-with-Wireshark/README.md) — Captured and analyzed ARP, ICMP, DNS, TCP, and UDP traffic; practiced gateway connectivity, DNS resolution, traceroute, and TCP port testing.
+
 ## Lab categories
 - IT Support & Troubleshooting
 - Windows Client
@@ -13,6 +17,7 @@ This folder contains hands-on technical labs completed as part of my IT Support 
 - Security & Monitoring
 
 ## Documentation standard
+
 Create one folder per lab using a short, descriptive name. Copy the lab template from [Templates/LAB_TEMPLATE.md](../Templates/LAB_TEMPLATE.md) into that folder and rename it to `README.md`.
 
 Suggested structure:
