@@ -5,6 +5,7 @@ This folder contains hands-on technical labs completed as part of my IT Support 
 ## Completed labs
 
 - [Lab 01 — Observe Network Layers with Wireshark](Lab-01-Observe-Network-Layers-with-Wireshark/README.md) — Captured and analyzed ARP, ICMP, DNS, TCP, and UDP traffic; practiced gateway connectivity, DNS resolution, traceroute, and TCP port testing.
+- [Lab 02 — Identify and Inspect Network Interfaces and Cables](Lab-02-Identify-Network-Interfaces-and-Cables/README.md) — Identified physical and virtual adapters, inspected IP configuration, reviewed network statistics, and studied Ethernet cable testing.
 
 ## Lab categories
 - IT Support & Troubleshooting
