@@ -1,14 +1,7 @@
-# Documentation
+# Technical Documentation
 
-This folder contains reusable technical documentation that supports the labs and projects.
+This section contains reusable knowledge-base articles, troubleshooting runbooks, procedures, and reference notes.
 
-Examples:
-- Troubleshooting guides
-- Step-by-step runbooks
-- Network diagrams and IP plans
-- Configuration notes
-- Checklists
-- Knowledge-base articles
-- Reference notes
+Use this area for documentation that applies across multiple courses or environments. Course-specific learning notes and lesson labs remain inside their course folders.
 
-Keep documents clear, dated when relevant, and linked to the lab or project they support. Remove or anonymize confidential information, hostnames, usernames, IP addresses, and screenshots from real workplaces unless you have explicit permission to publish them.
+Every troubleshooting guide should distinguish symptoms, checks performed, findings, resolution, verification, and prevention.

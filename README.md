@@ -1,68 +1,46 @@
-# Ahmed Hany Samir
+# Ahmed Hany Samir — IT Support Portfolio
 
-**IT Support | Desktop Support | Junior Systems Administration**
+**IT Support | Help Desk | Desktop Support | Junior Systems Administration**
 
-Business Information Systems graduate building a career in IT Support and Systems Administration through hands-on labs, troubleshooting practice, and technical documentation.
+This repository documents my structured learning journey, practical labs, troubleshooting work, scripts, and technical projects through clear documentation and verifiable evidence.
 
-I’m interested in supporting users, troubleshooting Windows environments, maintaining endpoint and network infrastructure, and continuously improving IT operations.
+## Portfolio Navigation
 
-## Professional Focus
-
-- IT Help Desk and Desktop Support
-- Windows 10/11 support and troubleshooting
-- Hardware and software support
-- Microsoft Outlook and printer troubleshooting
-- User account setup and IT asset documentation
-- Foundational knowledge of Windows Server, Active Directory, Group Policy, and networking
-
-## Currently Learning
-
-- Windows Server and Active Directory administration
-- Networking fundamentals and troubleshooting
-- Microsoft 365 and Microsoft Entra ID
-- Microsoft Intune and endpoint management
-- PowerShell automation
-- IT service management practices
-
-## Hands-on Portfolio
-
-This repository is my central portfolio for documenting practical IT work. As I complete each lab or project, I will add:
-
-- The scenario and objective
-- Lab environment and tools
-- Implementation steps and configuration
-- Troubleshooting process and outcomes
-- Screenshots, diagrams, and supporting documentation
-- Key takeaways and lessons learned
-
-### Planned Lab Areas
-
-| Area | Topics |
+| Area | Purpose |
 |---|---|
-| IT Support | Windows troubleshooting, hardware, software, printers, user support |
-| Networking | TCP/IP, DNS, DHCP, Wi-Fi, VPN, Wireshark |
-| Systems Administration | Windows Server, Active Directory, Group Policy, file and print services |
-| Microsoft Cloud | Microsoft 365, Entra ID, Exchange Online, Teams, OneDrive |
-| Endpoint Management | Intune, device compliance, configuration profiles, application deployment |
-| Automation | PowerShell fundamentals and IT support scripts |
-| ITSM | Incident management, service requests, knowledge base, and documentation |
+| [Certifications](./Certifications/README.md) | Certificate → course → unit → lesson → lab/evidence |
+| [Home Lab](./Home-Lab/README.md) | Personal test environments, virtual machines, and network diagrams |
+| [Projects](./Projects/README.md) | Larger end-to-end technical projects |
+| [Scripts](./Scripts/README.md) | Reusable PowerShell and automation scripts |
+| [Documentation](./Documentation/README.md) | Troubleshooting guides, runbooks, and knowledge-base articles |
+| [Templates](./Templates/README.md) | Standard templates for consistent documentation |
 
-> These are learning areas and planned labs. I will clearly distinguish completed hands-on work from topics currently being studied.
+## Current Learning Progress
 
-## Career Interests
+### Google IT Support Professional Certificate
 
-I am interested in entry-level opportunities such as:
+- **Course 1 — Technical Support Fundamentals:** Coursera course completed; review and practical reinforcement in progress.
+- **Course 2 — The Bits and Bytes of Computer Networking:** In progress.
+- **Courses 3–5:** Not started.
+- **Optional course — Accelerate Your Job Search with AI:** Not started; supplementary.
 
-- IT Help Desk / IT Support
-- Desktop Support
-- Technical Support
-- IT Operations
-- Junior Systems Administrator
+**First completed practical lab:** [IT Support Intake and Data-to-Information](./Certifications/Google-IT-Support-Professional-Certificate/01-technical-support-fundamentals/01-introduction-to-information-technology/Lessons/01-what-is-information-technology/labs/01-it-support-intake-and-data-to-information/README.md).
 
-## Connect
+## Documentation Standards
 
-- **GitHub:** [@ahmed-hanny](https://github.com/ahmed-hanny)
+Every lab distinguishes between **Planned**, **In Progress**, and **Completed**. A lab is marked Completed only after actual execution, verification, and evidence capture.
+
+## Security and Privacy
+
+- Use fictional data or a personal test environment.
+- Never publish passwords, tokens, private keys, personal data, or employer/customer information.
+- Sanitize screenshots before publishing.
+- Distinguish supplementary exercises from official course labs.
+
+## Career Focus
+
+Entry-level IT Support, Help Desk, Desktop Support, Technical Support, IT Operations, and Junior Systems Administration.
 
 ---
 
-*This portfolio is continuously updated as I build, test, document, and improve my technical skills.*
+*Updated as practical work is completed, verified, and documented.*

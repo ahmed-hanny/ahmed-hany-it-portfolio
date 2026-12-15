@@ -1,17 +1,7 @@
 # Projects
 
-This folder contains larger, end-to-end projects that combine multiple skills or labs into a practical outcome.
+This section contains larger end-to-end technical projects that combine multiple lessons or skills.
 
-## Project documentation
-Each project should have its own folder and a `README.md` explaining:
-- Business scenario and objective
-- Scope and requirements
-- Architecture or design
-- Environment and tools
-- Implementation steps
-- Screenshots, diagrams, and evidence
-- Issues encountered and resolutions
-- Testing and validation
-- Final outcome and lessons learned
+A project is different from a single lesson lab: it should have a defined problem, scope, requirements, design, implementation, testing, documentation, and a clear result.
 
-Do not describe planned work as completed. Include only evidence that can be shared safely.
+Projects will be added here when they are actually built and verified. Course-specific small exercises remain inside their relevant course, unit, and lesson folders.

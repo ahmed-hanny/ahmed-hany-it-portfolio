@@ -1,3 +1,5 @@
+**Portfolio path:** Google IT Support Professional Certificate → Course 1 → Unit 01 → Lesson 01.  
+
 # Practical Lab — IT Support Intake and Data-to-Information
 
 > **Supplementary practice — not an official Coursera lab.**  
