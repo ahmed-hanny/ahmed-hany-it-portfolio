@@ -1,3 +1,6 @@
+> **Course placement:** Course 2 — Unit 01: Introduction to Computer Networking.  
+> **Mapping note:** Kept as a unit-level lab because a specific lesson mapping has not been confirmed.
+
 # Lab 02 — Identify and Inspect Network Interfaces and Cables
 
 ## 1. Lab Overview
