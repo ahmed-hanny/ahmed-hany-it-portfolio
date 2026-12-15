@@ -2,44 +2,36 @@
 
 **Course:** Technical Support Fundamentals  
 **Unit:** Introduction to Information Technology  
-**Lesson status:** Reviewed for this practical exercise; supplementary lab completed.
+**Status:** Lesson reviewed for this exercise; supplementary lab completed.
+
+## Lesson Workspace
+
+| Section | Contents |
+|---|---|
+| [Explanation](./Explanation/README.md) | Full lesson explanation, key concepts, examples, and terminology |
+| [Interview Questions](./Interview-Questions/README.md) | Interview questions and answer frameworks |
+| [Quiz & Knowledge Check](./Quiz-and-Knowledge-Check/README.md) | Ten review questions with answers and explanations |
+| [Practical Labs](./labs/README.md) | Practical exercises linked to this lesson |
 
 ## Learning Focus
 
-- Define Information Technology (IT) in practical terms.
+- Define Information Technology in practical terms.
 - Distinguish raw data from information produced by organizing and analyzing data.
-- Understand the role of people and IT support in using technology to solve business needs.
-- Connect IT concepts to a user-support scenario.
+- Understand why users and their goals are central to IT support.
+- Recognize IT support and desktop support responsibilities.
+- Explain the digital divide and how digital skills affect access to services.
 
-## Core Concept — Data vs. Information
-
-**Data** is a collection of raw facts or observations. By itself, it may not clearly explain what is happening.
-
-**Information** is data that has been organized, grouped, counted, or interpreted so that it becomes useful for understanding a situation or making a decision.
-
-In this lesson's practical exercise, six fictional support tickets were entered into Excel. The individual ticket records were raw data. Grouping them by issue, department, and status produced useful information:
-
-- `Cannot sign in`: 3 tickets.
-- `Printer not responding`: 2 tickets.
-- `Application is slow`: 1 ticket.
-- Open: 4 tickets; Resolved: 2 tickets.
-
-The analysis also showed why counts must be interpreted carefully: the most frequent issue is not automatically the highest-priority incident. Impact, urgency, and scope must also be considered.
-
-## Practical Lab
+## Practical Work
 
 - [Practical Lab — IT Support Intake and Data-to-Information](./labs/01-it-support-intake-and-data-to-information/README.md) — **Completed supplementary practice; not an official Coursera lab.**
 
-## Lesson Resources
-
-The full lesson explanation, interview practice, and knowledge check remain in the study workspace. This README records the portfolio-facing learning outcome and links the practical work.
-
 ## Mastery Check
 
-After completing this lesson, I should be able to:
+After studying this lesson, I should be able to explain IT, Data vs. Information, the role of people in IT, the digital divide, and the value of user-centered support without reading prepared definitions.
 
-1. Explain IT using a practical example.
-2. Distinguish raw data from information.
-3. Explain how ticket analysis can support IT operations.
-4. Explain why ticket priority depends on impact, urgency, and scope—not frequency alone.
-5. Describe how understanding the user's goal improves the quality of an IT support ticket.
+## Source Study Pages
+
+- [Lesson page in Notion](https://app.notion.com/p/436cbd8a6006818eb0f3deeac1110433)
+- [Explanation](https://app.notion.com/p/436cbd8a6006815d8505f8f444f16902)
+- [Interview Questions](https://app.notion.com/p/436cbd8a6006811cae87fb72ed7b6cfe)
+- [Quiz & Knowledge Check](https://app.notion.com/p/436cbd8a6006815095fac248b5cbc15c)
