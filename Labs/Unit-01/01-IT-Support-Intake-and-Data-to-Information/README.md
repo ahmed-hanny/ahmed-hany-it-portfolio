@@ -208,7 +208,11 @@ General checks when formula results do not match:
 | Date | December 15, 2026 |
 | Tools used | Microsoft Excel, Notepad |
 | Actual results | 6 total tickets; 3 login issues; 2 printer issues; 1 slow-application issue; 4 Open; 2 Resolved |
-| Evidence | One combined screenshot was captured during the exercise. The image has not been added to this repository yet. |
+| Evidence | One combined screenshot is included below and stored in this lab folder. |
+
+## Evidence
+
+![Combined lab evidence showing the Excel ticket dataset, analysis results, and fictional incident ticket](./Evidence-01-03-Complete-Lab.png)
 
 ## Lessons Learned
 
