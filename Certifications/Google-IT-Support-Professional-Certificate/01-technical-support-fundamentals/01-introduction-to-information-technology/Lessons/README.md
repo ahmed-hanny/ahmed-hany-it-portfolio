@@ -6,9 +6,9 @@ Each lesson is documented in its own folder as it is reviewed. A lesson folder c
 
 1. [What Is Information Technology?](./01-what-is-information-technology/README.md) — reviewed; supplementary lab completed.
 2. [What Does an IT Support Specialist Do?](./02-what-does-an-it-support-specialist-do/README.md) — studied; supplementary troubleshooting simulation completed. Real device execution and screenshots remain pending.
-3. [From the Abacus to the Analytical Engine](https://app.notion.com/p/436cbd8a60068104a791e1b9c3217e10)
+3. [From the Abacus to the Analytical Engine](./03-from-the-abacus-to-the-analytical-engine/README.md) — studied; supplementary password-recovery algorithm and Flowchart design completed. No application was implemented or executed.
 4. [The Path to Modern Computers](https://app.notion.com/p/436cbd8a600681d8a364ef38f99f6cad)
-5. [The Language of Computers](https://app.notion.com/p/436cbd8a600681c690e3e73eb02b336d)
+5. [The Language of Computers](https://app.notion.com/p/436cbd8a600681c690e3e73ec8d3df8c)
 6. [Character Encoding](https://app.notion.com/p/436cbd8a600681319816d4dc11b763f0)
 7. [Binary and Logic Gates](https://app.notion.com/p/436cbd8a6006819bab68f7200d69e175)
 8. [Supplementary Reading: Logic Gates](https://app.notion.com/p/436cbd8a600681e1a71bf398cdf6eccf)
