@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650" role="img" aria-labelledby="title desc">
+<title id="title">Printer port configuration comparison</title>
+<desc id="desc">Illustrative before-and-after comparison showing LPR on an affected workstation and the approved RAW TCP port 9100 configuration, keeping the same printer IP address.</desc>
+<rect width="1200" height="650" rx="28" fill="#0C1727"/>
+<text x="60" y="68" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="34" font-weight="700">Printer port configuration comparison</text>
+<text x="60" y="106" fill="#B7C9DE" font-family="Arial,sans-serif" font-size="19">Illustrative diagram for the simulated case — not captured from Windows.</text>
+<rect x="58" y="155" width="500" height="360" rx="22" fill="#332C31" stroke="#C58C80" stroke-width="2"/>
+<rect x="642" y="155" width="500" height="360" rx="22" fill="#17392F" stroke="#79C7A0" stroke-width="2"/>
+<text x="95" y="205" fill="#FFDAD3" font-family="Arial,sans-serif" font-size="25" font-weight="700">Affected workstation — Before</text>
+<text x="95" y="270" fill="#E8EAF0" font-family="Arial,sans-serif" font-size="19">Printer IP address</text>
+<text x="505" y="270" text-anchor="end" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="22" font-weight="700">192.168.1.50</text>
+<line x1="95" y1="292" x2="520" y2="292" stroke="#69565A"/>
+<text x="95" y="345" fill="#E8EAF0" font-family="Arial,sans-serif" font-size="19">Protocol selected</text>
+<text x="505" y="345" text-anchor="end" fill="#FFD0C4" font-family="Arial,sans-serif" font-size="25" font-weight="700">LPR</text>
+<line x1="95" y1="368" x2="520" y2="368" stroke="#69565A"/>
+<text x="95" y="425" fill="#E8EAF0" font-family="Arial,sans-serif" font-size="19">RAW TCP port</text>
+<text x="505" y="425" text-anchor="end" fill="#E8EAF0" font-family="Arial,sans-serif" font-size="21">Not selected</text>
+<rect x="95" y="457" width="425" height="38" rx="10" fill="#563B3A"/>
+<text x="307" y="482" text-anchor="middle" fill="#FFE0D9" font-family="Arial,sans-serif" font-size="16" font-weight="700">Does not match the approved standard</text>
+<text x="679" y="205" fill="#D4F5E3" font-family="Arial,sans-serif" font-size="25" font-weight="700">Approved configuration — After</text>
+<text x="679" y="270" fill="#E8EAF0" font-family="Arial,sans-serif" font-size="19">Printer IP address</text>
+<text x="1089" y="270" text-anchor="end" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="22" font-weight="700">192.168.1.50</text>
+<line x1="679" y1="292" x2="1104" y2="292" stroke="#46695A"/>
+<text x="679" y="345" fill="#E8EAF0" font-family="Arial,sans-serif" font-size="19">Protocol selected</text>
+<text x="1089" y="345" text-anchor="end" fill="#B8F0D1" font-family="Arial,sans-serif" font-size="25" font-weight="700">RAW</text>
+<line x1="679" y1="368" x2="1104" y2="368" stroke="#46695A"/>
+<text x="679" y="425" fill="#E8EAF0" font-family="Arial,sans-serif" font-size="19">RAW TCP port</text>
+<text x="1089" y="425" text-anchor="end" fill="#B8F0D1" font-family="Arial,sans-serif" font-size="25" font-weight="700">9100</text>
+<rect x="679" y="457" width="425" height="38" rx="10" fill="#1E6248"/>
+<text x="891" y="482" text-anchor="middle" fill="#E5FFF1" font-family="Arial,sans-serif" font-size="16" font-weight="700">Matches the administrator-approved standard</text>
+<path d="M570 336 H630" stroke="#91A9C4" stroke-width="5" fill="none"/>
+<path d="M616 323 L632 336 L616 349" stroke="#91A9C4" stroke-width="5" fill="none"/>
+<rect x="58" y="550" width="1084" height="52" rx="14" fill="#162A40" stroke="#3D5B76"/>
+<text x="84" y="583" fill="#D9E8F6" font-family="Arial,sans-serif" font-size="18">Simulated verification: Windows test page and the user's invoice printed successfully after the approved configuration was applied.</text>
+</svg>
