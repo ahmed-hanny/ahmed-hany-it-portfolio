@@ -1,7 +1,7 @@
 # Unit 01 — Introduction to Information Technology
 
 **Course:** Technical Support Fundamentals  
-**Unit status:** Review in progress — Lesson 01 supplementary lab completed; Lesson 02 troubleshooting simulation completed, with real device execution still pending.
+**Unit status:** Review in progress — Lesson 01 supplementary lab completed; Lesson 02 troubleshooting simulation completed with real device execution pending; Lesson 03 algorithm-design simulation completed.
 
 ## Unit Overview
 
@@ -15,6 +15,7 @@ The lesson sequence is listed in [Lessons/README.md](./Lessons/README.md).
 
 - [Lesson 01 — IT Support Intake and Data-to-Information](./Lessons/01-what-is-information-technology/labs/01-it-support-intake-and-data-to-information/README.md) — completed supplementary practice using fictional ticket data and captured evidence.
 - [Lesson 02 — Build a Troubleshooting Case](./Lessons/02-what-does-an-it-support-specialist-do/labs/01-build-a-troubleshooting-case/README.md) — supplementary printer troubleshooting simulation. The scenario was completed in chat; real workstation execution and screenshots are still pending.
+- [Lesson 03 — Design a Simple Algorithm](./Lessons/03-from-the-abacus-to-the-analytical-engine/labs/01-design-a-simple-algorithm/README.md) — supplementary password-recovery algorithm and Flowchart design simulation. No application was built or executed.
 
 ## Scripts
 
@@ -39,11 +40,13 @@ These resources are organized separately from lesson-level explanation and lab r
     ├── Lessons/
     │   └── [lesson-folder]/
     │       ├── README.md
+    │       ├── Explanation/
+    │       ├── Interview-Questions/
+    │       ├── Quiz-and-Knowledge-Check/
     │       └── labs/
     │           └── [lab-folder]/
     │               ├── README.md
-    │               └── visuals/
-    │                   └── [illustrative-diagram].svg
+    │               └── flowchart.mmd
     ├── Resources/
     ├── Scripts/   (when applicable)
     └── Projects/  (when applicable)
