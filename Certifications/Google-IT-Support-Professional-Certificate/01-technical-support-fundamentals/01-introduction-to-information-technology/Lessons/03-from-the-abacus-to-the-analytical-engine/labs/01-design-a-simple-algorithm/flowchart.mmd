@@ -1,0 +1,19 @@
+flowchart TD
+    A([Start]) --> B[Enter username, email or phone]
+    B --> C[Apply anti-bot check when required]
+    C --> D[Locate account and send OTP to a pre-verified recovery channel]
+    D --> E[User enters OTP]
+    E --> F{OTP correct, unused and not expired?}
+    F -- No --> G[Reject reset access and show safe error]
+    G --> H{Attempts remaining?}
+    H -- Yes --> E
+    H -- No --> I([End - Temporarily rate-limited])
+    F -- Yes --> J[Create a short-lived one-time reset session]
+    J --> K[Enter new password and confirmation]
+    K --> L{Password policy met and values match?}
+    L -- No --> M[Show validation message]
+    M --> K
+    L -- Yes --> N[Hash and save password securely]
+    N --> O[Invalidate OTP and reset session]
+    O --> P[Show success message and redirect to login]
+    P --> Q([End])
