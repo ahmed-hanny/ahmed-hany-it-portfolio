@@ -41,8 +41,8 @@ Unicode identifies a character with a Code Point; UTF-8 determines how that Code
 
 - Lesson explanation: reviewed and clarified through discussion.
 - Practical lab: completed on Windows using Notepad and Microsoft Excel; results checked.
-- Interview questions: prepared with model answers; no full interview-question review is recorded yet.
-- Quiz: prepared with an answer key; no attempt or score is recorded yet.
+- Interview questions: reviewed and completed; the learner reports answering all questions in the Word guide correctly.
+- Quiz: completed; all 8 answers correct (8/8, 100%), as reported by the learner.
 - No system configuration was changed.
 
 ## Study Source
