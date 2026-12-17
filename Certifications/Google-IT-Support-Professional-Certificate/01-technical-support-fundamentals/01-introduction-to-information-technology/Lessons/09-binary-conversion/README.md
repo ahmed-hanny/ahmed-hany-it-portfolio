@@ -34,7 +34,7 @@ This lesson reinforces binary conversion practice introduced earlier. Its added 
 
 - Source lesson and lab: reviewed.
 - Word study guide: prepared.
-- Excel workbook: created with five worksheets; formulas and key outputs checked.
+- Excel workbook: created with five worksheets, formulas and key outputs checked, and uploaded to the Lesson 09 GitHub lab folder.
 - Learner opened and reviewed the Lesson 09 workbook; all required conversion exercises completed and checked in both directions.
 - Key results: 00010011 = 19; 179 = 10110011; 10011101 = 157; 87 = 01010111.
 - Workbook file upload to the GitHub lab folder is tracked separately and is not yet verified.
