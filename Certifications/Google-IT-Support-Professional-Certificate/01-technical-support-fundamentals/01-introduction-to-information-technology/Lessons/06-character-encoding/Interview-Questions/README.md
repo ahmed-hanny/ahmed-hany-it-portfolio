@@ -42,4 +42,4 @@ I would import the CSV using **Data → From Text/CSV**, select **65001: Unicode
 
 ## Practice Status
 
-These interview questions and suggested answers are prepared for review. A full spoken or written interview practice session has not yet been recorded.
+**Practice status:** Completed. The learner reports answering all interview questions included in the Word study guide correctly. The answers were not independently re-marked in this chat, so this is recorded as a learner-reported result.
