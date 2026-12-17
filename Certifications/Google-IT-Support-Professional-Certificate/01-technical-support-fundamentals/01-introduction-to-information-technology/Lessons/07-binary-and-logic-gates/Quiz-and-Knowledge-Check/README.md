@@ -73,4 +73,4 @@ Choose the best answer for each question. Check your responses with the answer k
 | 7 | C |
 | 8 | B |
 
-**Tracking note:** The quiz is prepared with an answer key. No learner attempt or score has been recorded yet.
+**Completion status:** Completed independently by the learner. No score is recorded because answers were not submitted for marking in chat.
