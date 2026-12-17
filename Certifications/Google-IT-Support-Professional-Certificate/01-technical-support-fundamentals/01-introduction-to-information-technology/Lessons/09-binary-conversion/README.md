@@ -38,7 +38,7 @@ This lesson reinforces binary conversion practice introduced earlier. Its added 
 - Learner opened and reviewed the Lesson 09 workbook; all required conversion exercises completed and checked in both directions.
 - Key results: 00010011 = 19; 179 = 10110011; 10011101 = 157; 87 = 01010111.
 - Workbook file upload to the GitHub lab folder is tracked separately and is not yet verified.
-- Interview questions and quiz: prepared; learner review and score not recorded.
+- Interview questions and quiz: completed independently by the learner; no score is recorded because answers were not submitted for marking in chat.
 
 ## Study Source
 
