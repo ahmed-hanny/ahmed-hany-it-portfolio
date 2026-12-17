@@ -12,7 +12,7 @@ Each lesson is documented in its own folder as it is reviewed. A lesson folder c
 6. [Character Encoding](./06-character-encoding/README.md) — explanation and practical CSV encoding lab completed; interview questions reviewed and quiz completed with all answers correct (learner-reported).
 7. [Binary and Logic Gates](./07-binary-and-logic-gates/README.md) — explanation and spreadsheet truth-table/firewall lab reviewed; quiz and interview questions prepared.
 8. [Supplementary Reading: Logic Gates](./08-supplementary-reading-logic-gates/README.md) — Half Adder reading expanded; three-gate spreadsheet simulation built and formula-verified by the assistant.
-9. [Binary Conversion](./09-binary-conversion/README.md) — study guide, binary-conversion workbook, repeated-division practice, and ASCII examples prepared; learner workbook review pending.
+9. [Binary Conversion](./09-binary-conversion/README.md) — learner reviewed the Excel workbook and completed the conversion exercises with reverse verification; study guide and GitHub lab documentation prepared.
 10. [Abstraction and Computer Layers](https://app.notion.com/p/436cbd8a600681a4ab55f63eb02b336d)
 11. [Certificate Benefits and Study Success Tips](https://app.notion.com/p/436cbd8a60068167a9dfdf04e60914c5)
 
