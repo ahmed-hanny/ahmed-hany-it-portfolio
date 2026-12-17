@@ -3,7 +3,7 @@
 **Course:** Google IT Support Professional Certificate — Course 1: Technical Support Fundamentals  
 **Unit:** Unit 01 — Introduction to Information Technology  
 **Source:** Notion Lesson 09; course Word reference, printed pages 40–44.  
-**Status:** Explanation, study guide, and formula-driven Excel workbook prepared. Workbook outputs checked by the assistant; learner review is pending.  
+**Status:** Explanation reviewed; learner opened and reviewed the Excel workbook and completed all required conversion exercises with reverse verification. Workbook formulas and key outputs were also checked by the assistant.  
 **Practical activity:** Binary Conversion Worksheet — supplementary practice, not an official Coursera lab.
 
 ## Lesson Workspace
@@ -35,7 +35,9 @@ This lesson reinforces binary conversion practice introduced earlier. Its added 
 - Source lesson and lab: reviewed.
 - Word study guide: prepared.
 - Excel workbook: created with five worksheets; formulas and key outputs checked.
-- Learner review of this Lesson 09 workbook: pending.
+- Learner opened and reviewed the Lesson 09 workbook; all required conversion exercises completed and checked in both directions.
+- Key results: 00010011 = 19; 179 = 10110011; 10011101 = 157; 87 = 01010111.
+- Workbook file upload to the GitHub lab folder is tracked separately and is not yet verified.
 - Interview questions and quiz: prepared; learner review and score not recorded.
 
 ## Study Source
