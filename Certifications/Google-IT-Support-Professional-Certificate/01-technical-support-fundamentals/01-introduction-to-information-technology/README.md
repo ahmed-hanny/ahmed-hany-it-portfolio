@@ -1,7 +1,7 @@
 # Unit 01 — Introduction to Information Technology
 
 **Course:** Technical Support Fundamentals  
-**Unit status:** Review in progress — Lesson 01 supplementary lab completed; Lesson 02 troubleshooting simulation completed with real device execution pending; Lesson 03 algorithm-design simulation completed; Lesson 04 documentation and comparison solution prepared, learner review pending.
+**Unit status:** Review in progress — Lessons 01–05 studied; supplementary practice completed for Lessons 01–05. Lesson 02 real device execution and screenshots remain pending; Lesson 03 algorithm remains a design simulation.
 
 ## Unit Overview
 
@@ -16,7 +16,8 @@ The lesson sequence is listed in [Lessons/README.md](./Lessons/README.md).
 - [Lesson 01 — IT Support Intake and Data-to-Information](./Lessons/01-what-is-information-technology/labs/01-it-support-intake-and-data-to-information/README.md) — completed supplementary practice using fictional ticket data and captured evidence.
 - [Lesson 02 — Build a Troubleshooting Case](./Lessons/02-what-does-an-it-support-specialist-do/labs/01-build-a-troubleshooting-case/README.md) — supplementary printer troubleshooting simulation. The scenario was completed in chat; real workstation execution and screenshots are still pending.
 - [Lesson 03 — Design a Simple Algorithm](./Lessons/03-from-the-abacus-to-the-analytical-engine/labs/01-design-a-simple-algorithm/README.md) — supplementary password-recovery algorithm and Flowchart design simulation. No application was built or executed.
-- [Lesson 04 — Compare Computing Generations](./Lessons/04-the-path-to-modern-computers/labs/01-compare-computing-generations/README.md) — supplementary comparison of mechanical calculators, vacuum-tube computers, transistor-based computers, and personal/mobile devices. Written solution prepared; learner review pending.
+- [Lesson 04 — Compare Computing Generations](./Lessons/04-the-path-to-modern-computers/labs/01-compare-computing-generations/README.md) — supplementary comparison of mechanical calculators, vacuum-tube computers, transistor-based computers, and personal/mobile devices. Learner review completed.
+- [Lesson 05 — Binary Representation Practice](./Lessons/05-the-language-of-computers/labs/01-binary-representation-practice/README.md) — decimal/binary conversions, ASCII examples, and 8-bit byte explanation. Guided calculation practice completed and checked.
 
 ## Scripts
 
