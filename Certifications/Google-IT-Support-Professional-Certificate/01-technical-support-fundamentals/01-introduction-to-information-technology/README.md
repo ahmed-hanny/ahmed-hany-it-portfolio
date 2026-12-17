@@ -21,7 +21,7 @@ The lesson sequence is listed in [Lessons/README.md](./Lessons/README.md).
 - [Lesson 06 — Diagnose a Text-Encoding Problem](./Lessons/06-character-encoding/labs/01-diagnose-a-text-encoding-problem/README.md) — create a UTF-8 CSV, reproduce mojibake in Excel, and resolve it by importing with 65001: Unicode (UTF-8). Lab executed and verified.
 - [Lesson 07 — Build Truth Tables](./Lessons/07-binary-and-logic-gates/labs/01-build-truth-tables/README.md) — logic-gate truth tables, NOT, and a firewall access rule. Excel workbook reviewed with the learner; firewall scenario answered correctly.
 - [Lesson 08 — Verify a Half Adder](./Lessons/08-supplementary-reading-logic-gates/labs/01-verify-a-half-adder/README.md) — assistant-built spreadsheet simulation of the reference XOR → NOT → AND circuit; all four input combinations passed formula checks. Learner review pending.
-- [Lesson 09 — Binary Conversion Worksheet](./Lessons/09-binary-conversion/labs/01-binary-conversion-worksheet/README.md) — binary/decimal conversion, repeated division by 2, reverse verification, and ASCII examples. Learner completed the exercises and reviewed the Excel workbook; formula results also checked by the assistant. GitHub workbook attachment upload is tracked separately.
+- [Lesson 09 — Binary Conversion Worksheet](./Lessons/09-binary-conversion/labs/01-binary-conversion-worksheet/README.md) — binary/decimal conversion, repeated division by 2, reverse verification, and ASCII examples. Learner completed the exercises and reviewed the Excel workbook; formula results also checked by the assistant. Excel workbook uploaded and linked in the lab folder.
 
 ## Scripts
 
