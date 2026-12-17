@@ -10,7 +10,7 @@ Practice converting binary values to decimal and decimal values to 8-bit binary.
 
 ## Companion Workbook
 
-[Download Lesson_09_Binary_Conversion_Lab.xlsx](./Lesson_09_Binary_Conversion_Lab.xlsx)
+**Workbook upload pending:** Download the companion Excel workbook from the study conversation and upload it into this lab folder with the filename `Lesson_09_Binary_Conversion_Lab.xlsx`.
 
 The workbook contains five worksheets:
 
