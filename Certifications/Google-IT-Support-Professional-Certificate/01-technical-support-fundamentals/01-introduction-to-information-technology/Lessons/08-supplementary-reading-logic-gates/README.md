@@ -46,8 +46,8 @@ For all four input combinations, this has the same output as the standard expres
 - Supplementary explanation: reviewed and expanded.
 - Half Adder workbook: created and formula-checked by the assistant.
 - Physical circuit: not built; this is a spreadsheet logic simulation.
-- Interview questions: prepared; learner review not yet recorded.
-- Quiz: prepared with answer key; learner attempt not yet recorded.
+- Interview questions: completed independently by the learner; answers were reviewed privately.
+- Quiz: completed independently by the learner. No score is recorded because answers were not submitted for marking in chat.
 
 ## Study Source
 
