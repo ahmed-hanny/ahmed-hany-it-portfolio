@@ -2,7 +2,7 @@
 
 **Lesson:** 09 — Binary Conversion  
 **Lab type:** Supplementary practice; not an official Coursera lab.  
-**Status:** Excel workbook created and formula-checked by the assistant. Learner review is pending.
+**Status:** Completed by the learner. The learner confirmed reviewing the Excel workbook and completing the required conversion exercises, including reverse verification. Workbook formulas and key outputs were also checked by the assistant.
 
 ## Objective
 
@@ -10,7 +10,7 @@ Practice converting binary values to decimal and decimal values to 8-bit binary.
 
 ## Companion Workbook
 
-**Workbook upload pending:** Download the companion Excel workbook from the study conversation and upload it into this lab folder with the filename `Lesson_09_Binary_Conversion_Lab.xlsx`.
+**Companion workbook:** The Excel workbook was reviewed and used by the learner to complete the exercises. The workbook file itself has not yet been verified as uploaded to this GitHub folder; upload it here as `Lesson_09_Binary_Conversion_Lab.xlsx` to make it downloadable directly from the repository.
 
 The workbook contains five worksheets:
 
@@ -66,4 +66,4 @@ No formula errors were found in the workbook scan.
 
 ## Execution and Evidence Notes
 
-This is a formula-driven spreadsheet practice workbook created and checked by the assistant. The learner has not yet confirmed opening or completing the Lesson 09 workbook. No physical hardware or production system was changed.
+The learner confirmed opening and reviewing the workbook and completing all required exercises. The assistant independently checked the workbook formulas and key results. No physical hardware or production system was changed.
