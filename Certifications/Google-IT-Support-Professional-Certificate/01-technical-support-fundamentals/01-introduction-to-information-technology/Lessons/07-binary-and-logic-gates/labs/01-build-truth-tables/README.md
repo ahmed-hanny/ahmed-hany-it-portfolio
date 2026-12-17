@@ -10,7 +10,7 @@ Use a spreadsheet to review the outputs of two-input logic gates, a NOT gate, an
 
 ## Workbook
 
-Companion workbook: `Lesson_07_Logic_Gates_Lab.xlsx`
+Companion workbook: [`Lesson_07_Logic_Gates_Lab.xlsx`](./Lesson_07_Logic_Gates_Lab.xlsx) — download the Excel workbook with four worksheets.
 
 The workbook contains four worksheets:
 
