@@ -73,4 +73,4 @@ Choose the best answer for each question. Check your responses with the answer k
 | 7 | A | ASCII lowercase a is 97, equal to 01100001 as an 8-bit byte. |
 | 8 | D | The leftmost bit in an 8-bit byte has weight 128. |
 
-**Tracking note:** The quiz is prepared with an answer key. Learner attempt or score has not yet been recorded.
+**Completion status:** Completed independently by the learner. No score is recorded because answers were not submitted for marking in chat.
