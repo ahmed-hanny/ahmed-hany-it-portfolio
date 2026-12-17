@@ -1,0 +1,8 @@
+flowchart LR
+    A["Input A"] --> X["XOR Gate"]
+    B["Input B"] --> X
+    X --> S["Output 2: Sum = A XOR B"]
+    X --> N["NOT Gate"]
+    N --> G["Final AND Gate"]
+    A --> G
+    G --> C["Output 1: Carry"]
