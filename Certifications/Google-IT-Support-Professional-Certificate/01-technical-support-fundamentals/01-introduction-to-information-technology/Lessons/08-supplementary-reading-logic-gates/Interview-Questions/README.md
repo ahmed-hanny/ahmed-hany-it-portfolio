@@ -42,4 +42,4 @@ In scripts, email searches, spreadsheet filters, firewall rules, and Group Polic
 
 ## Practice Status
 
-Questions and suggested answers are prepared. Learner review has not yet been recorded.
+**Practice status:** Completed independently by the learner. Detailed answers were reviewed privately and were not submitted for marking in chat.
