@@ -9,7 +9,7 @@ Each lesson is documented in its own folder as it is reviewed. A lesson folder c
 3. [From the Abacus to the Analytical Engine](./03-from-the-abacus-to-the-analytical-engine/README.md) — studied; supplementary password-recovery algorithm and Flowchart design completed. No application was implemented or executed.
 4. [The Path to Modern Computers](./04-the-path-to-modern-computers/README.md) — explanation, interview questions, and quiz reviewed; supplementary comparison exercise completed.
 5. [The Language of Computers](./05-the-language-of-computers/README.md) — studied; supplementary binary-representation practice completed and checked.
-6. [Character Encoding](https://app.notion.com/p/436cbd8a600681319816d4dc11b763f0)
+6. [Character Encoding](./06-character-encoding/README.md) — explanation reviewed; supplementary CSV encoding lab completed and verified.
 7. [Binary and Logic Gates](https://app.notion.com/p/436cbd8a6006819bab68f7200d69e175)
 8. [Supplementary Reading: Logic Gates](https://app.notion.com/p/436cbd8a600681e1a71bf398cdf6eccf)
 9. [Binary Conversion](https://app.notion.com/p/436cbd8a600681ccb1f2e18dd2bb8e03)
