@@ -87,6 +87,22 @@ The source file was not necessarily damaged; the problem was the way the applica
 
 **Final verification: PASS.** The encoding mismatch was reproduced and resolved by selecting UTF-8 during Excel import.
 
+## Screenshots / Evidence
+
+The screenshots below document the actual Excel results from this lab. Upload the two image files into the `screenshots` subfolder using the exact filenames shown here.
+
+### Before — CSV opened directly in Excel
+
+Arabic text appears corrupted while the English text remains readable.
+
+![Before: Arabic text displayed incorrectly in Excel](./screenshots/01-before-encoding-fix.webp)
+
+### After — CSV imported with UTF-8
+
+After choosing `65001: Unicode (UTF-8)` in the import dialog, Arabic and English text display correctly.
+
+![After: Arabic and English text displayed correctly in Excel](./screenshots/02-after-encoding-fix.webp)
+
 ## Lessons Learned
 
 1. The encoding used to read a text file must match the encoding used to create it.
