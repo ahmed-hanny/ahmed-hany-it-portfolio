@@ -29,8 +29,8 @@
 - Explanation: reviewed.
 - Practical workbook: created with four worksheets and reviewed with the learner.
 - Firewall scenario: learner correctly explained why a disabled account causes access to be denied.
-- Interview questions: prepared with model answers; learner review not yet recorded.
-- Quiz: prepared with answer key; learner attempt not yet recorded.
+- Interview questions: completed independently by the learner; answers were reviewed privately.
+- Quiz: completed independently by the learner. No score is recorded because answers were not submitted for marking in chat.
 
 ## Study Source
 
