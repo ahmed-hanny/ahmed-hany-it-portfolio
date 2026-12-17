@@ -2,8 +2,8 @@
 
 **Course:** Google IT Support Professional Certificate — Course 1: Technical Support Fundamentals  
 **Unit:** Unit 01 — Introduction to Information Technology  
-**Documentation status:** Prepared; learner review pending.  
-**Practical activity:** Supplementary comparison exercise; solution prepared. This is not an official Coursera lab.
+**Documentation status:** Explanation, interview questions, and quiz reviewed; supplementary comparison exercise completed.  
+**Practical activity:** Supplementary comparison exercise; not an official Coursera lab.
 
 ## Lesson Workspace
 
@@ -27,13 +27,12 @@
 
 ## Review Record
 
-- Explanation: prepared for learner study; review not yet recorded.
-- Interview Questions: prepared; answers not yet attempted or reviewed.
-- Quiz & Knowledge Check: prepared; no score recorded.
-- Practical Lab: four-generation comparison and conclusion prepared; learner review pending.
+- Explanation: reviewed.
+- Interview Questions: reviewed.
+- Quiz & Knowledge Check: reviewed.
+- Practical Lab: supplementary comparison exercise completed.
 
 ## Study Source
 
 - [Lesson 04 in Notion](https://app.notion.com/p/436cbd8a600681d8a364ef38f99f6cad)
 - Course 1 Word reference — Unit 01, Lesson 04, printed pages 18–22.
-
