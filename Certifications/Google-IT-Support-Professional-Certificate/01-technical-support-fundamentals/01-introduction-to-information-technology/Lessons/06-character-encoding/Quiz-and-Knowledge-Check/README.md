@@ -73,4 +73,4 @@ Choose the best answer for each question. Check your responses with the answer k
 | 7 | B | The bytes were decoded with an encoding that did not match UTF-8. |
 | 8 | B | 65001 identifies UTF-8 in the Excel import workflow. |
 
-**Tracking note:** The quiz is documented and ready for independent review. No quiz score is recorded until the learner submits answers for checking.
+**Completion result:** Completed — 8/8 correct (100%), as reported by the learner on 17 December 2026. The score is learner-reported; no separate answer sheet was submitted for independent re-marking.
