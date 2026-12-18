@@ -11,4 +11,4 @@ Lessons are added in the user's agreed GitHub portfolio sequence. Some Coursera 
 - [Lesson 07 — Power Supply Units (PSU)](./07-power-supply-unit/README.md) — Explanation, interview questions, and quiz studied; supplementary PSU specification-reading lab completed.
 - [Lesson 08 — Mobile Devices](./08-mobile-devices/README.md) — Explanation, interview questions, and quiz published. No separate practical lab required; learning reinforced through support scenarios.
 - [Lesson 09 — Peripherals and Ports](./09-peripherals-and-ports/README.md) — Learning package published; supplementary Dell Latitude 5580 port-identification lab completed and approved.
-- [Lesson 10 — BIOS and UEFI](./10-bios-and-uefi/README.md) — Next lesson in the GitHub portfolio sequence; read-only firmware/boot-order inspection lab in progress.
+- [Lesson 10 — BIOS and UEFI](./10-bios-and-uefi/README.md) — Explanation, interview questions, and quiz documented; read-only lab partially performed and paused. Windows-side Legacy/MBR findings and MBR2GPT validation failure recorded; firmware inspection remains pending.
