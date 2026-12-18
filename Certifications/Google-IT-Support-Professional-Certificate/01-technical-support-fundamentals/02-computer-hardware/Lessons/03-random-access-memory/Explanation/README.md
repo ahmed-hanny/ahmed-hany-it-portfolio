@@ -106,6 +106,14 @@ RAM speed is commonly expressed in MT/s (and may be displayed as MHz in some uti
 
 Different capacities or speeds may work together on some systems, but the actual configuration depends on the CPU memory controller, motherboard, BIOS, and module arrangement. Some platforms can run part of the memory in dual-channel mode and the remaining capacity in a different mode.
 
+#### Dual Channel — Visual Explanation
+
+![Dual-channel memory diagram: the memory controller uses Channel A and Channel B to communicate with two RAM modules, increasing memory bandwidth when supported and correctly configured.](./Assets/dual-channel-memory.svg)
+
+**How to read the diagram:** the memory controller communicates with two RAM modules over two separate memory channels (Channel A and Channel B). When the processor and motherboard support dual-channel operation and the modules are installed in the recommended slots, the system can transfer data over both channels, increasing available memory bandwidth. This does not necessarily double every application's performance.
+
+**Important:** the diagram is conceptual. It does not show a universal motherboard slot order. Always use the exact motherboard or laptop service manual to identify the correct slots for a dual-channel configuration.
+
 Do not assume RAM slot colors or numbering are identical across manufacturers. Follow the exact motherboard/laptop service manual.
 
 ## 10. Troubleshooting Slow Performance Before Recommending More RAM
