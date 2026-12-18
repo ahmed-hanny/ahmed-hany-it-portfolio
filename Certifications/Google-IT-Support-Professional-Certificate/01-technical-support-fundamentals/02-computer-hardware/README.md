@@ -1,7 +1,7 @@
 # Unit 02 — Computer Hardware
 
 **Course:** Technical Support Fundamentals  
-**Unit status:** In Progress — GitHub portfolio numbering follows the user's agreed sequence; some original Coursera lessons are intentionally skipped. Lessons 01 and 02 completed; earlier lessons 03–08 are being studied or reviewed. Supplementary labs have been completed for RAM inspection, motherboard layout, Windows storage inspection, capacity conversion, PSU specification reading, and port identification.
+**Unit status:** In Progress — GitHub portfolio numbering follows the user's agreed sequence; some original Coursera lessons are intentionally skipped. Lessons 01 and 02 completed; earlier lessons 03–08 are being studied or reviewed. Supplementary labs have been completed for RAM inspection, motherboard layout, Windows storage inspection, capacity conversion, PSU specification reading, port identification, and PC assembly planning.
 
 ## Unit Overview
 
@@ -19,6 +19,7 @@ CPU, RAM, motherboard, storage, data storage measurements, power supply, mobile 
 - [Lesson 08 — Mobile Devices](./Lessons/08-mobile-devices/README.md) — Learning materials published; no separate practical lab required. Review and quiz status to be recorded after learner completion.
 - [Lesson 09 — Peripherals and Ports](./Lessons/09-peripherals-and-ports/README.md) — Learning package published; supplementary port-identification lab completed and approved.
 - [Lesson 10 — BIOS and UEFI](./Lessons/10-bios-and-uefi/README.md) — Explanation, interview questions, and quiz documented; read-only lab partially performed and paused. Windows-side Legacy/MBR findings and MBR2GPT validation failure recorded; firmware inspection remains pending.
+- [Lesson 11 — PC Assembly Planning and Component Inspection](./Lessons/11-pc-assembly-planning-and-component-inspection/README.md) — Virtual planning and video-review lab completed; no physical assembly or first-boot test performed.
 
 ## Practical Labs
 
@@ -55,12 +56,13 @@ These resources are organized separately from lesson-level explanation and lab r
 │   ├── 07-power-supply-unit/
 │   ├── 08-mobile-devices/
 │   ├── 09-peripherals-and-ports/
-│   └── 10-bios-and-uefi/
+│   ├── 10-bios-and-uefi/
+│   └── 11-pc-assembly-planning-and-component-inspection/
 │       ├── README.md
 │       ├── Explanation/README.md
 │       ├── Interview-Questions/README.md
 │       ├── Quiz-and-Knowledge-Check/README.md
-│       └── labs/01-inspect-bios-boot-order-read-only/README.md
+│       └── labs/01-assembly-planning-and-component-inspection/README.md
 ├── Resources/
 ├── Scripts/   (when applicable)
 └── Projects/ (when applicable)
