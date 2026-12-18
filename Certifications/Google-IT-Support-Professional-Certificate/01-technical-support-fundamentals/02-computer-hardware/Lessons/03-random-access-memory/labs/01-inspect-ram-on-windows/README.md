@@ -7,7 +7,7 @@
 
 | Item | Details |
 |---|---|
-| Status | In Progress — Parts A and B captured; Part C pending |
+| Status | In Progress — Parts A, B, and C captured; Part D interpretation in progress |
 | Category | Computer Hardware / Memory |
 | Environment | Windows PC or laptop |
 | Tools | Task Manager, Resource Monitor, System Information (msinfo32) |
@@ -67,7 +67,7 @@ Inspect RAM details using Windows tools, identify applications using the most me
 
 ## Actual Results
 
-**Parts A and B captured from the submitted Task Manager screenshots on December 18, 2026.** Part C remains pending.
+**Parts A, B, and C captured from the submitted Windows screenshots on December 18, 2026.** The capacity comparison is complete; final performance interpretation remains in progress.
 
 | Field | Actual result |
 |---|---|
@@ -79,14 +79,35 @@ Inspect RAM details using Windows tools, identify applications using the most me
 | Form factor | SO-DIMM |
 | Hardware reserved | 365 MB |
 | Top memory-consuming processes | Google Chrome (18 processes): 1,306.4 MB; ServiceShell: 68.4 MB; Dell Instrumentation: 58.8 MB; Task Manager: 27.6 MB; Dell.CoreServices.Client: 23.2 MB; Windows Explorer: 22.1 MB; Service Host: Clipboard User Service: 17.2 MB; Service Host: Diagnostic Policy: 17.2 MB; Dell Data Manager: 15.7 MB; DSAService (32 bit): 15.7 MB |
-| System Information — Installed Physical Memory | Pending — Part C not yet performed |
-| System Information — Total Physical Memory | Pending — Part C not yet performed |
+| System Information — Installed Physical Memory | 8.00 GB |
+| System Information — Total Physical Memory | 7.64 GB |
 
 ### Part B — Top memory consumers observed in Task Manager
 
 The submitted **Processes** screenshot showed approximately **70% Memory usage** at capture time. The Memory column was sorted in descending order. Google Chrome was the largest visible consumer at 1,306.4 MB across a grouped entry showing 18 processes. Chrome uses a multi-process architecture; the grouped count does not mean 18 separate applications are open. The remaining visible processes each used substantially less memory.
 
 This snapshot alone does not establish a fault or prove that the device needs a RAM upgrade. Browser tabs, extensions, and websites can affect Chrome's memory use. No processes were ended and no settings were changed.
+
+### Part C — System Information results
+
+The submitted System Information memory screenshot showed:
+
+| Field | Observed result | Interpretation |
+|---|---:|---|
+| Installed Physical Memory (RAM) | 8.00 GB | Physical RAM installed in the system. |
+| Total Physical Memory | 7.64 GB | Physical memory available to Windows after hardware reservations. |
+| Available Physical Memory | 2.20 GB | Free/available physical memory at the time of this screenshot. |
+| Total Virtual Memory | 11.9 GB | System commit limit, approximately combining usable physical RAM and page-file capacity. |
+| Available Virtual Memory | 5.20 GB | Available commit capacity at the time of this screenshot; not a RAM-only value. |
+| Page File Space | 4.25 GB | Size of the page file reported by System Information. |
+
+### Part D — Capacity comparison and interpretation
+
+- Task Manager reported 8.0 GB installed and approximately 7.6 GB usable; System Information reported 8.00 GB installed and 7.64 GB total physical memory. These readings agree after rounding.
+- The difference between 8.00 GB installed and 7.64 GB available to Windows is approximately 0.36 GB, consistent with the 365 MB Hardware Reserved value shown in Task Manager.
+- Available physical memory changed from 2.5 GB in the Task Manager screenshot to 2.20 GB in the later System Information screenshot. These are time-dependent readings, so a difference is expected as applications use or release memory.
+- Total Virtual Memory (11.9 GB) includes the usable physical memory and page-file capacity. The 4.25 GB page file is disk-backed virtual memory and is not equivalent in speed to physical RAM.
+- The current snapshots do not prove a persistent RAM bottleneck or justify an upgrade. Memory usage was about 68–70%, and more than 2 GB was available in the captured snapshots. A longer observation during the actual slowdown would be needed.
 
 ### Additional values visible in Task Manager
 
@@ -114,8 +135,8 @@ At the screenshot time, memory use was around 68% and 2.5 GB was available. This
 
 - [x] Captured Task Manager → Performance → Memory values.
 - [x] Identified the highest visible memory-consuming processes from the Processes tab.
-- [ ] Recorded System Information memory values.
-- [ ] Compared installed and system-reported memory.
+- [x] Recorded System Information memory values.
+- [x] Compared installed and system-reported memory.
 - [ ] Considered CPU and Disk usage before recommending an upgrade.
 - [ ] Confirmed no physical disassembly or BIOS changes were made.
 
@@ -127,10 +148,10 @@ At the screenshot time, memory use was around 68% and 2.5 GB was available. This
 
 | Field | Result |
 |---|---|
-| Status | In Progress — Parts A and B completed; Part C pending |
-| Date | December 18, 2026 (Parts A and B) |
+| Status | In Progress — Parts A, B, and C completed; Part D interpretation in progress |
+| Date | December 18, 2026 (Parts A, B, and C) |
 | Tools used | Task Manager, Resource Monitor, System Information |
-| Actual results | Part A: 8.0 GB installed; 7.6 GB usable; 5.1 GB in use; 2.5 GB available; 2133 MHz; 1 of 2 slots; SO-DIMM; 365 MB hardware reserved. Part B: Chrome 1,306.4 MB (18 processes); next visible: ServiceShell 68.4 MB and Dell Instrumentation 58.8 MB; Memory usage approximately 70% at capture time. |
+| Actual results | Part A: 8.0 GB installed; 7.6 GB usable; 5.1 GB in use; 2.5 GB available; 2133 MHz; 1 of 2 slots; SO-DIMM; 365 MB hardware reserved. Part B: Chrome 1,306.4 MB (18 processes); ServiceShell 68.4 MB; Dell Instrumentation 58.8 MB; Memory usage approximately 70%. Part C: 8.00 GB Installed Physical Memory; 7.64 GB Total Physical Memory; 2.20 GB Available Physical Memory; 11.9 GB Total Virtual Memory; 5.20 GB Available Virtual Memory; 4.25 GB Page File Space. |
 | Evidence | Do not upload screenshots containing personal identifiers; record verified technical values instead. |
 
 ---
