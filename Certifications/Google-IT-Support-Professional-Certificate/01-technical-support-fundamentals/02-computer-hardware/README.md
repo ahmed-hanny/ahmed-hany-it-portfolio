@@ -12,7 +12,7 @@ CPU, RAM, motherboard, storage, power supply, ports, cables, BIOS/UEFI, safe har
 - [Lesson 01 — CPU Cache and Overclocking](./Lessons/01-cpu-cache-and-overclocking/README.md) — **Completed:** explanation, interview questions, quiz, and supplementary CPU/cache inspection lab.
 - [Lesson 02 — Central Processing Unit (CPU)](./Lessons/02-central-processing-unit/README.md) — **Completed:** explanation, interview questions, quiz, and supplementary CPU specification/compatibility lab.
 - [Lesson 03 — Random Access Memory (RAM)](./Lessons/03-random-access-memory/README.md) — **In Progress:** lesson materials prepared; supplementary RAM inspection lab completed.
-- [Lesson 04 — Motherboard](./Lessons/04-motherboard/README.md) — **In Progress:** supplementary motherboard layout lab completed; explanation, interview, and quiz review pending.
+- [Lesson 04 — Motherboard](./Lessons/04-motherboard/README.md) — **In Progress:** explanation, interview, and quiz materials published and awaiting learner review; supplementary motherboard layout lab completed.
 
 ## Practical Labs
 
@@ -45,9 +45,14 @@ These resources are organized separately from lesson-level explanation and lab r
 │   ├── 03-random-access-memory/
 │   └── 04-motherboard/
 │       ├── README.md
+│       ├── Explanation/README.md
+│       ├── Interview-Questions/README.md
+│       ├── Quiz-and-Knowledge-Check/README.md
 │       ├── Assets/
 │       │   └── latitude-5580-motherboard-layout-schematic.svg
 │       └── labs/
+│           ├── Assets/
+│           │   └── latitude-5580-motherboard-layout-schematic.svg
 │           └── 01-inspect-motherboard-layout/
 │               └── README.md
 ├── Resources/
