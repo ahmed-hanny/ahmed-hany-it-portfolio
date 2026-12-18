@@ -1,7 +1,7 @@
 # Unit 02 — Computer Hardware
 
 **Course:** Technical Support Fundamentals  
-**Unit status:** In Progress — Lessons 01 and 02 completed; Lessons 03–08 are being studied or reviewed. Supplementary labs have been completed for RAM inspection, motherboard layout, Windows storage inspection, capacity conversion, and PSU specification reading. Lesson 08 does not require a separate practical lab.
+**Unit status:** In Progress — GitHub portfolio numbering follows the user's agreed sequence; some original Coursera lessons are intentionally skipped. Lessons 01 and 02 completed; earlier lessons 03–08 are being studied or reviewed. Supplementary labs have been completed for RAM inspection, motherboard layout, Windows storage inspection, capacity conversion, PSU specification reading, and port identification.
 
 ## Unit Overview
 
@@ -14,10 +14,11 @@ CPU, RAM, motherboard, storage, data storage measurements, power supply, mobile 
 - [Lesson 03 — Random Access Memory (RAM)](./Lessons/03-random-access-memory/README.md) — **In Progress:** lesson materials prepared; supplementary RAM inspection lab completed.
 - [Lesson 04 — Motherboard](./Lessons/04-motherboard/README.md) — **In Progress:** explanation, interview, and quiz materials published; supplementary motherboard layout lab completed.
 - [Lesson 05 — Storage Devices](./Lessons/05-storage-devices/README.md) — **In Progress:** explanation, interview questions, and quiz published; supplementary Windows storage inspection lab completed.
-- [Lesson 06 — Data Storage Measurements](./Lessons/06-data-storage-measurements/README.md) — **In Progress:** explanation, interview questions, and quiz published; supplementary advertised-versus-displayed capacity calculation lab completed.
+- [Lesson 06 — Data Storage Measurements](./Lessons/06-data-storage-measurements/README.md) — **In Progress:** explanation, interview questions, and quiz published; supplementary capacity-conversion lab completed.
 - [Lesson 07 — Power Supply Units (PSU)](./Lessons/07-power-supply-unit/README.md) — **Study reviewed:** explanation, interview questions, and quiz studied; supplementary PSU specification-reading lab completed.
 - [Lesson 08 — Mobile Devices](./Lessons/08-mobile-devices/README.md) — Learning materials published; no separate practical lab required. Review and quiz status to be recorded after learner completion.
-- [Lesson 10 — Peripherals and Ports](./Lessons/10-peripherals-and-ports/README.md) — Learning package published; supplementary port-identification lab completed and approved. Lesson review and quiz completion remain separate.
+- [Lesson 09 — Peripherals and Ports](./Lessons/09-peripherals-and-ports/README.md) — Learning package published; supplementary port-identification lab completed and approved.
+- [Lesson 10 — BIOS and UEFI](./Lessons/10-bios-and-uefi/README.md) — Next in the GitHub portfolio sequence; read-only firmware/boot-order inspection lab in progress.
 
 ## Practical Labs
 
@@ -53,12 +54,13 @@ These resources are organized separately from lesson-level explanation and lab r
 │   ├── 06-data-storage-measurements/
 │   ├── 07-power-supply-unit/
 │   ├── 08-mobile-devices/
-│   └── 10-peripherals-and-ports/
+│   ├── 09-peripherals-and-ports/
+│   └── 10-bios-and-uefi/
 │       ├── README.md
 │       ├── Explanation/README.md
 │       ├── Interview-Questions/README.md
 │       ├── Quiz-and-Knowledge-Check/README.md
-│       └── labs/01-build-port-identification-sheet/README.md
+│       └── labs/01-inspect-bios-boot-order-read-only/README.md
 ├── Resources/
 ├── Scripts/   (when applicable)
 └── Projects/ (when applicable)
