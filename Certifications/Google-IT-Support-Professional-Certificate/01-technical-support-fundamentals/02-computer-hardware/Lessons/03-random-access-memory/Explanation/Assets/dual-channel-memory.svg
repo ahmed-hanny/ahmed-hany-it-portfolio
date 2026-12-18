@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650" role="img" aria-labelledby="title desc">
+  <title id="title">Dual-Channel Memory Diagram</title>
+  <desc id="desc">A memory controller connects to two RAM modules through separate memory channels, A and B, enabling increased memory bandwidth when supported and correctly configured.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6faff"/>
+      <stop offset="1" stop-color="#edf5ff"/>
+    </linearGradient>
+    <linearGradient id="chip" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#153d73"/>
+      <stop offset="1" stop-color="#0b2852"/>
+    </linearGradient>
+    <linearGradient id="ram" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#168a69"/>
+      <stop offset="1" stop-color="#0d604d"/>
+    </linearGradient>
+    <marker id="arrowA" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto">
+      <path d="M0 0 L12 6 L0 12 z" fill="#277bd1"/>
+    </marker>
+    <marker id="arrowB" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto">
+      <path d="M0 0 L12 6 L0 12 z" fill="#0c9e91"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="650" rx="28" fill="url(#bg)"/>
+  <rect x="44" y="34" width="1112" height="88" rx="22" fill="#103464"/>
+  <text x="600" y="91" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#ffffff">DUAL-CHANNEL MEMORY</text>
+
+  <!-- Memory controller -->
+  <g transform="translate(64 206)">
+    <rect x="0" y="0" width="292" height="286" rx="28" fill="url(#chip)" stroke="#0a2850" stroke-width="5"/>
+    <rect x="24" y="24" width="244" height="238" rx="18" fill="none" stroke="#9fc7ef" stroke-width="3"/>
+    <g stroke="#b8cee6" stroke-width="8" stroke-linecap="round">
+      <path d="M32 -14 v-26 M78 -14 v-26 M124 -14 v-26 M170 -14 v-26 M216 -14 v-26 M262 -14 v-26"/>
+      <path d="M32 300 v26 M78 300 v26 M124 300 v26 M170 300 v26 M216 300 v26 M262 300 v26"/>
+      <path d="M-14 38 h-26 M-14 84 h-26 M-14 130 h-26 M-14 176 h-26 M-14 222 h-26"/>
+      <path d="M306 38 h26 M306 84 h26 M306 130 h26 M306 176 h26 M306 222 h26"/>
+    </g>
+    <g transform="translate(146 100)" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round">
+      <rect x="-28" y="-28" width="56" height="56" rx="8"/>
+      <path d="M-53 -53 L-35 -35 M0 -65 V-35 M53 -53 L35 -35 M65 0 H35 M53 53 L35 35 M0 65 V35 M-53 53 L-35 35 M-65 0 H-35"/>
+      <circle cx="-53" cy="-53" r="6" fill="#ffffff"/><circle cx="0" cy="-65" r="6" fill="#ffffff"/>
+      <circle cx="53" cy="-53" r="6" fill="#ffffff"/><circle cx="65" cy="0" r="6" fill="#ffffff"/>
+      <circle cx="53" cy="53" r="6" fill="#ffffff"/><circle cx="0" cy="65" r="6" fill="#ffffff"/>
+      <circle cx="-53" cy="53" r="6" fill="#ffffff"/><circle cx="-65" cy="0" r="6" fill="#ffffff"/>
+    </g>
+    <text x="146" y="206" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#ffffff">Memory</text>
+    <text x="146" y="239" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#ffffff">Controller</text>
+  </g>
+
+  <!-- Channel paths -->
+  <path d="M362 292 H780" stroke="#277bd1" stroke-width="22" stroke-linecap="round" marker-end="url(#arrowA)"/>
+  <path d="M362 444 H780" stroke="#0c9e91" stroke-width="22" stroke-linecap="round" marker-end="url(#arrowB)"/>
+  <rect x="492" y="250" width="208" height="82" rx="41" fill="#277bd1"/>
+  <text x="596" y="302" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="700" fill="#ffffff">Channel A</text>
+  <rect x="492" y="402" width="208" height="82" rx="41" fill="#0c9e91"/>
+  <text x="596" y="454" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="700" fill="#ffffff">Channel B</text>
+
+  <!-- RAM Module 1 -->
+  <g transform="translate(810 204)">
+    <text x="178" y="0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#103464">RAM Module 1</text>
+    <rect x="0" y="24" width="356" height="92" rx="12" fill="url(#ram)" stroke="#064c3e" stroke-width="4"/>
+    <g fill="#123f3c" stroke="#9fd1c2" stroke-width="2">
+      <rect x="20" y="42" width="42" height="46" rx="4"/><rect x="78" y="42" width="42" height="46" rx="4"/>
+      <rect x="136" y="42" width="42" height="46" rx="4"/><rect x="194" y="42" width="42" height="46" rx="4"/>
+      <rect x="252" y="42" width="42" height="46" rx="4"/><rect x="310" y="42" width="28" height="46" rx="4"/>
+    </g>
+    <path d="M28 116 v13 M56 116 v13 M84 116 v13 M112 116 v13 M140 116 v13 M168 116 v13 M196 116 v13 M224 116 v13 M252 116 v13 M280 116 v13 M308 116 v13 M336 116 v13" stroke="#c89a35" stroke-width="8" stroke-linecap="round"/>
+  </g>
+
+  <!-- RAM Module 2 -->
+  <g transform="translate(810 356)">
+    <text x="178" y="0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#103464">RAM Module 2</text>
+    <rect x="0" y="24" width="356" height="92" rx="12" fill="url(#ram)" stroke="#064c3e" stroke-width="4"/>
+    <g fill="#123f3c" stroke="#9fd1c2" stroke-width="2">
+      <rect x="20" y="42" width="42" height="46" rx="4"/><rect x="78" y="42" width="42" height="46" rx="4"/>
+      <rect x="136" y="42" width="42" height="46" rx="4"/><rect x="194" y="42" width="42" height="46" rx="4"/>
+      <rect x="252" y="42" width="42" height="46" rx="4"/><rect x="310" y="42" width="28" height="46" rx="4"/>
+    </g>
+    <path d="M28 116 v13 M56 116 v13 M84 116 v13 M112 116 v13 M140 116 v13 M168 116 v13 M196 116 v13 M224 116 v13 M252 116 v13 M280 116 v13 M308 116 v13 M336 116 v13" stroke="#c89a35" stroke-width="8" stroke-linecap="round"/>
+  </g>
+
+  <rect x="174" y="556" width="852" height="62" rx="18" fill="#dcecff" stroke="#1b4e86" stroke-width="2"/>
+  <text x="600" y="594" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#103464">Increased memory bandwidth when supported and correctly configured</text>
+</svg>
