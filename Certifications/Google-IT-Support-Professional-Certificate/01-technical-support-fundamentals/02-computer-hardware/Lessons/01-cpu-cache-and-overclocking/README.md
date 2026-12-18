@@ -2,7 +2,16 @@
 
 **Course:** Technical Support Fundamentals  
 **Unit:** Computer Hardware  
-**Study status:** Lesson reviewed; supplementary CPU inspection lab completed.
+**Study status:** **Completed — explanation reviewed, interview questions reviewed, quiz completed/reviewed, and supplementary practical lab completed on December 18, 2026.**
+
+## Lesson Workspace
+
+| Section | Contents |
+|---|---|
+| [Explanation](./Explanation/README.md) | CPU Cache, L1/L2/L3, Clock Speed, BCLK, Base Speed, Multiplier, Turbo Boost, Overclocking, voltage, and stability |
+| [Interview Questions](./Interview-Questions/README.md) | Ten interview questions with suggested answer frameworks |
+| [Quiz & Knowledge Check](./Quiz-and-Knowledge-Check/README.md) | Twelve review questions with answers and explanations |
+| [Practical Labs](./labs/README.md) | Read-only CPU and cache inspection exercise |
 
 ## Learning Focus
 
@@ -11,9 +20,16 @@
 - Explain how Turbo Boost differs from manual Overclocking.
 - Recognize the thermal, power, stability, and warranty considerations of Overclocking.
 
-## Practical Work
+## Completion Record
 
-- [Practical Lab — Inspect CPU and Cache Information](./labs/01-inspect-cpu-and-cache-information/README.md) — **Completed supplementary practice; not an official Coursera lab.**
+| Component | Status | Date |
+|---|---|---|
+| Explanation | Reviewed and understood | December 18, 2026 |
+| Interview Questions | Reviewed and understood | December 18, 2026 |
+| Quiz & Knowledge Check | Completed / reviewed | December 18, 2026 |
+| Supplementary Practical Lab | Completed and verified | December 18, 2026 |
+
+**Assessment note:** No numeric quiz score is recorded.
 
 ## Source Study Page
 
@@ -22,4 +38,4 @@
 
 ## Study Note
 
-The practical exercise was read-only. No BIOS/UEFI settings, CPU multipliers, clock frequencies, or voltages were changed.
+The practical exercise was read-only. No BIOS/UEFI settings, CPU multipliers, clock frequencies, or voltages were changed. The lab is supplementary practice, not an official Coursera lab.
