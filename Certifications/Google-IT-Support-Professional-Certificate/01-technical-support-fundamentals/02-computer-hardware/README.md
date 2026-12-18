@@ -18,7 +18,7 @@ CPU, RAM, motherboard, storage, data storage measurements, power supply, mobile 
 - [Lesson 07 — Power Supply Units (PSU)](./Lessons/07-power-supply-unit/README.md) — **Study reviewed:** explanation, interview questions, and quiz studied; supplementary PSU specification-reading lab completed.
 - [Lesson 08 — Mobile Devices](./Lessons/08-mobile-devices/README.md) — Learning materials published; no separate practical lab required. Review and quiz status to be recorded after learner completion.
 - [Lesson 09 — Peripherals and Ports](./Lessons/09-peripherals-and-ports/README.md) — Learning package published; supplementary port-identification lab completed and approved.
-- [Lesson 10 — BIOS and UEFI](./Lessons/10-bios-and-uefi/README.md) — Next in the GitHub portfolio sequence; read-only firmware/boot-order inspection lab in progress.
+- [Lesson 10 — BIOS and UEFI](./Lessons/10-bios-and-uefi/README.md) — Explanation, interview questions, and quiz documented; read-only lab partially performed and paused. Windows-side Legacy/MBR findings and MBR2GPT validation failure recorded; firmware inspection remains pending.
 
 ## Practical Labs
 
