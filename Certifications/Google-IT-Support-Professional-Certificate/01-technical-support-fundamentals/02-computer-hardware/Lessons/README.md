@@ -10,3 +10,4 @@ Lessons are added in original Coursera order. Each lesson folder contains its le
 - [Lesson 06 — Data Storage Measurements](./06-data-storage-measurements/README.md) — Explanation, interview questions, and quiz published; supplementary capacity-conversion lab completed.
 - [Lesson 07 — Power Supply Units (PSU)](./07-power-supply-unit/README.md) — Explanation, interview questions, and quiz studied; supplementary PSU specification-reading lab completed.
 - [Lesson 08 — Mobile Devices](./08-mobile-devices/README.md) — Explanation, interview questions, and quiz published. No separate practical lab required; learning reinforced through support scenarios.
+- [Lesson 10 — Peripherals and Ports](./10-peripherals-and-ports/README.md) — Learning package published; supplementary Dell Latitude 5580 port-identification lab completed and approved.
