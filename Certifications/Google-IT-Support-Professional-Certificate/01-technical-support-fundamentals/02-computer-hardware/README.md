@@ -1,7 +1,7 @@
 # Unit 02 — Computer Hardware
 
 **Course:** Technical Support Fundamentals  
-**Unit status:** In Progress — Lessons 01 and 02 reviewed and documented; supplementary CPU/cache and CPU-specification labs completed.
+**Unit status:** In Progress — Lessons 01 and 02 completed; Lesson 03 study and RAM inspection lab in progress.
 
 ## Unit Overview
 
@@ -11,6 +11,7 @@ CPU, RAM, motherboard, storage, power supply, ports, cables, BIOS/UEFI, safe har
 
 - [Lesson 01 — CPU Cache and Overclocking](./Lessons/01-cpu-cache-and-overclocking/README.md) — **Completed:** explanation, interview questions, quiz, and supplementary CPU/cache inspection lab.
 - [Lesson 02 — Central Processing Unit (CPU)](./Lessons/02-central-processing-unit/README.md) — **Completed:** explanation, interview questions, quiz, and supplementary CPU specification/compatibility lab.
+- [Lesson 03 — Random Access Memory (RAM)](./Lessons/03-random-access-memory/README.md) — **In Progress:** lesson explanation, interview questions, quiz, and read-only RAM inspection lab prepared.
 
 ## Practical Labs
 
@@ -39,13 +40,14 @@ These resources are organized separately from lesson-level explanation and lab r
 ├── README.md
 ├── Lessons/
 │   ├── 01-cpu-cache-and-overclocking/
-│   └── 02-central-processing-unit/
+│   ├── 02-central-processing-unit/
+│   └── 03-random-access-memory/
 │       ├── README.md
 │       ├── Explanation/README.md
 │       ├── Interview-Questions/README.md
 │       ├── Quiz-and-Knowledge-Check/README.md
 │       └── labs/
-│           └── 01-inspect-cpu-specifications/
+│           └── 01-inspect-ram-on-windows/
 │               └── README.md
 ├── Resources/
 ├── Scripts/   (when applicable)
