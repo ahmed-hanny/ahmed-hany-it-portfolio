@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1050" viewBox="0 0 900 1050">
+<rect width="900" height="1050" fill="#f7f9fc"/>
+<text x="450" y="48" font-family="Arial,sans-serif" font-size="28" font-weight="bold" text-anchor="middle" fill="#172033">MSI PRO B650-S WIFI — Connector Map</text>
+<text x="450" y="78" font-family="Arial,sans-serif" font-size="16" text-anchor="middle" fill="#526078">Educational schematic based on the official MSI User Guide • Not to scale</text>
+<rect x="170" y="115" width="560" height="820" rx="24" fill="#263b35" stroke="#14251f" stroke-width="8"/>
+<rect x="330" y="285" width="220" height="215" rx="16" fill="#b8c5c0" stroke="#e6ece9" stroke-width="5"/>
+<text x="440" y="390" font-family="Arial" font-size="24" font-weight="bold" text-anchor="middle" fill="#1a2924">CPU SOCKET</text>
+<text x="440" y="420" font-family="Arial" font-size="16" text-anchor="middle" fill="#1a2924">AM5</text>
+<rect x="580" y="245" width="40" height="350" rx="7" fill="#a9b4b0" stroke="#e9efec" stroke-width="3"/>
+<rect x="630" y="245" width="40" height="350" rx="7" fill="#a9b4b0" stroke="#e9efec" stroke-width="3"/>
+<rect x="680" y="245" width="25" height="350" rx="5" fill="#a9b4b0"/>
+<text x="635" y="220" font-family="Arial" font-size="17" font-weight="bold" text-anchor="middle" fill="#fff">4 DIMM SLOTS</text>
+<text x="600" y="620" font-family="Arial" font-size="13" text-anchor="middle" fill="#fff">RAM</text>
+<text x="650" y="620" font-family="Arial" font-size="13" text-anchor="middle" fill="#fff">RAM</text>
+<rect x="205" y="150" width="110" height="32" rx="6" fill="#e8b85c"/><text x="260" y="172" font-family="Arial" font-size="15" font-weight="bold" text-anchor="middle" fill="#172033">CPU_PWR1</text>
+<rect x="205" y="190" width="110" height="32" rx="6" fill="#e8b85c"/><text x="260" y="212" font-family="Arial" font-size="15" font-weight="bold" text-anchor="middle" fill="#172033">CPU_PWR2</text>
+<rect x="350" y="135" width="115" height="28" rx="6" fill="#83c7e8"/><text x="407" y="154" font-family="Arial" font-size="14" font-weight="bold" text-anchor="middle" fill="#142033">CPU_FAN1</text>
+<rect x="475" y="135" width="115" height="28" rx="6" fill="#83c7e8"/><text x="532" y="154" font-family="Arial" font-size="14" font-weight="bold" text-anchor="middle" fill="#142033">PUMP_FAN1</text>
+<rect x="600" y="135" width="105" height="28" rx="6" fill="#83c7e8"/><text x="652" y="154" font-family="Arial" font-size="14" font-weight="bold" text-anchor="middle" fill="#142033">SYS_FAN1</text>
+<rect x="680" y="650" width="35" height="95" rx="6" fill="#e8b85c"/><text x="665" y="700" font-family="Arial" font-size="15" font-weight="bold" text-anchor="end" fill="#fff">ATX_PWR1</text>
+<rect x="670" y="770" width="45" height="28" rx="4" fill="#b9d58a"/><rect x="670" y="810" width="45" height="28" rx="4" fill="#b9d58a"/>
+<text x="650" y="790" font-family="Arial" font-size="14" text-anchor="end" fill="#fff">SATA_1–4</text>
+<rect x="680" y="855" width="35" height="35" rx="5" fill="#83c7e8"/><text x="660" y="878" font-family="Arial" font-size="14" text-anchor="end" fill="#fff">SYS_FAN3</text>
+<rect x="185" y="390" width="40" height="35" rx="5" fill="#83c7e8"/><text x="240" y="413" font-family="Arial" font-size="14" fill="#fff">SYS_FAN4</text>
+<rect x="370" y="570" width="190" height="22" rx="5" fill="#9eabd8"/><text x="465" y="612" font-family="Arial" font-size="16" text-anchor="middle" fill="#fff">M2_1 (M.2 SSD)</text>
+<rect x="290" y="700" width="320" height="45" rx="7" fill="#9eabd8"/><text x="450" y="729" font-family="Arial" font-size="18" font-weight="bold" text-anchor="middle" fill="#172033">PCIe expansion area</text>
+<text x="450" y="885" font-family="Arial" font-size="16" text-anchor="middle" fill="#fff">Lower edge headers / front panel</text>
+<text x="450" y="985" font-family="Arial,sans-serif" font-size="16" text-anchor="middle" fill="#526078">Connector locations are simplified; use the manual for exact placement and orientation.</text>
+</svg>
