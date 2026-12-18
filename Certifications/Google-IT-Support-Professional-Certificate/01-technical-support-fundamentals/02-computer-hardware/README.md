@@ -21,6 +21,7 @@ CPU, RAM, motherboard, storage, data storage measurements, power supply, mobile 
 - [Lesson 10 — BIOS and UEFI](./Lessons/10-bios-and-uefi/README.md) — Explanation, interview questions, and quiz documented; read-only lab partially performed and paused. Windows-side Legacy/MBR findings and MBR2GPT validation failure recorded; firmware inspection remains pending.
 - [Lesson 11 — PC Assembly Planning and Component Inspection](./Lessons/11-pc-assembly-planning-and-component-inspection/README.md) — Virtual planning and video-review lab completed; no physical assembly or first-boot test performed.
 - [Lesson 12 — Component and Cable Mapping: RAM, Storage, Fans and PSU](./Lessons/12-component-and-cable-mapping/README.md) — Virtual planning and guided-review lab completed; no physical assembly or first-boot test performed.
+- [Lesson 13 — PC Assembly (3): GPU, Peripherals and First Boot](./Lessons/13-pc-assembly-gpu-peripherals-and-first-boot/README.md) — Learning package published; guided first-boot diagnostic simulation completed. No physical assembly or BIOS changes performed.
 
 ## Practical Labs
 
@@ -59,7 +60,8 @@ These resources are organized separately from lesson-level explanation and lab r
 │   ├── 09-peripherals-and-ports/
 │   ├── 10-bios-and-uefi/
 │   ├── 11-pc-assembly-planning-and-component-inspection/
-│   └── 12-component-and-cable-mapping/
+│   ├── 12-component-and-cable-mapping/
+│   └── 13-pc-assembly-gpu-peripherals-and-first-boot/
 │       ├── README.md
 │       ├── Explanation/README.md
 │       ├── Interview-Questions/README.md
