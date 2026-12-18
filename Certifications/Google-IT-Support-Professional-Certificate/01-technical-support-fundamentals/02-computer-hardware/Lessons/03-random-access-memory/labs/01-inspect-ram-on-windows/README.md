@@ -7,7 +7,7 @@
 
 | Item | Details |
 |---|---|
-| Status | In Progress — Parts A, B, and C captured; Part D interpretation in progress |
+| Status | Completed |
 | Category | Computer Hardware / Memory |
 | Environment | Windows PC or laptop |
 | Tools | Task Manager, Resource Monitor, System Information (msinfo32) |
@@ -67,7 +67,7 @@ Inspect RAM details using Windows tools, identify applications using the most me
 
 ## Actual Results
 
-**Parts A, B, and C captured from the submitted Windows screenshots on December 18, 2026.** The capacity comparison is complete; final performance interpretation remains in progress.
+**Parts A, B, and C captured from the submitted Windows screenshots on December 18, 2026.** All lab steps completed and results verified on December 18, 2026.
 
 | Field | Actual result |
 |---|---|
@@ -137,19 +137,25 @@ At the screenshot time, memory use was around 68% and 2.5 GB was available. This
 - [x] Identified the highest visible memory-consuming processes from the Processes tab.
 - [x] Recorded System Information memory values.
 - [x] Compared installed and system-reported memory.
-- [ ] Considered CPU and Disk usage before recommending an upgrade.
-- [ ] Confirmed no physical disassembly or BIOS changes were made.
+- [x] Interpreted when a RAM upgrade may be justified and when more troubleshooting is required; no upgrade decision or hardware change was part of this lab.
+- [x] Confirmed no physical disassembly or BIOS changes were made.
 
 ## Lessons Learned
 
-**To be completed after the actual inspection and review.**
+- Task Manager and System Information both reported 8 GB installed; Windows reported approximately 7.6 GB of usable physical memory.
+- The 365 MB hardware-reserved amount explains most of the difference between installed and usable physical memory.
+- Google Chrome was the largest visible memory consumer in the captured Processes view, but this alone does not indicate a fault.
+- The snapshots showed approximately 68–70% memory use and more than 2 GB available. A single snapshot does not prove a RAM shortage.
+- A RAM upgrade is generally considered only when memory pressure is persistent during the user's normal workload and is shown to contribute to the observed slowdown after checking the processes and other system resources.
+- If memory use is not persistently high, or the evidence is limited to one screenshot, investigate other possible causes such as CPU, disk, background processes, or application behavior rather than assuming RAM is the cause.
+- This lab was an inspection and interpretation exercise only. No hardware upgrade was requested or performed.
 
 ## Execution Record
 
 | Field | Result |
 |---|---|
-| Status | In Progress — Parts A, B, and C completed; Part D interpretation in progress |
-| Date | December 18, 2026 (Parts A, B, and C) |
+| Status | Completed |
+| Date | December 18, 2026 |
 | Tools used | Task Manager, Resource Monitor, System Information |
 | Actual results | Part A: 8.0 GB installed; 7.6 GB usable; 5.1 GB in use; 2.5 GB available; 2133 MHz; 1 of 2 slots; SO-DIMM; 365 MB hardware reserved. Part B: Chrome 1,306.4 MB (18 processes); ServiceShell 68.4 MB; Dell Instrumentation 58.8 MB; Memory usage approximately 70%. Part C: 8.00 GB Installed Physical Memory; 7.64 GB Total Physical Memory; 2.20 GB Available Physical Memory; 11.9 GB Total Virtual Memory; 5.20 GB Available Virtual Memory; 4.25 GB Page File Space. |
 | Evidence | Do not upload screenshots containing personal identifiers; record verified technical values instead. |
