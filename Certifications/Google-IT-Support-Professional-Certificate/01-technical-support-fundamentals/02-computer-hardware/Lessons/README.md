@@ -14,3 +14,5 @@ Lessons are added in the user's agreed GitHub portfolio sequence. Some Coursera 
 - [Lesson 10 — BIOS and UEFI](./10-bios-and-uefi/README.md) — Explanation, interview questions, and quiz documented; read-only lab partially performed and paused. Windows-side Legacy/MBR findings and MBR2GPT validation failure recorded; firmware inspection remains pending.
 - [Lesson 11 — PC Assembly Planning and Component Inspection](./11-pc-assembly-planning-and-component-inspection/README.md) — Learning package published; virtual planning and video-review lab completed. No physical assembly or first-boot test performed.
 - [Lesson 12 — Component and Cable Mapping: RAM, Storage, Fans and PSU](./12-component-and-cable-mapping/README.md) — Learning package published; virtual planning and guided-review lab completed. No physical assembly or first-boot test performed.
+
+- [Lesson 13 — PC Assembly (3): GPU, Peripherals and First Boot](./13-pc-assembly-gpu-peripherals-and-first-boot/README.md) — Learning package published; guided first-boot diagnostic simulation completed. No physical assembly or BIOS changes performed.
