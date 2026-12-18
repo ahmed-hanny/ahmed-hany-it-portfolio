@@ -67,7 +67,7 @@ Inspect RAM details using Windows tools, identify applications using the most me
 
 ## Actual Results
 
-**Parts A, B, and C captured from the submitted Windows screenshots on December 18, 2026.** All lab steps completed and results verified on December 18, 2026.
+**All lab steps completed and results verified on December 18, 2026.** Parts A, B, and C were captured from the submitted Windows screenshots.
 
 | Field | Actual result |
 |---|---|
@@ -107,7 +107,7 @@ The submitted System Information memory screenshot showed:
 - The difference between 8.00 GB installed and 7.64 GB available to Windows is approximately 0.36 GB, consistent with the 365 MB Hardware Reserved value shown in Task Manager.
 - Available physical memory changed from 2.5 GB in the Task Manager screenshot to 2.20 GB in the later System Information screenshot. These are time-dependent readings, so a difference is expected as applications use or release memory.
 - Total Virtual Memory (11.9 GB) includes the usable physical memory and page-file capacity. The 4.25 GB page file is disk-backed virtual memory and is not equivalent in speed to physical RAM.
-- The current snapshots do not prove a persistent RAM bottleneck or justify an upgrade. Memory usage was about 68–70%, and more than 2 GB was available in the captured snapshots. A longer observation during the actual slowdown would be needed.
+- The current snapshots do not prove a persistent RAM bottleneck or justify an upgrade. Memory usage was about 68–70%, and more than 2 GB was available in the captured snapshots. This is sufficient for the lesson's inspection exercise; a longer observation would only be needed in a separate real-world troubleshooting case if a user reported recurring slowdowns.
 
 ### Additional values visible in Task Manager
 
@@ -120,7 +120,7 @@ The submitted System Information memory screenshot showed:
 
 ### Initial interpretation
 
-At the screenshot time, memory use was around 68% and 2.5 GB was available. This single snapshot does not prove a RAM shortage or justify an upgrade. We still need to identify the top memory-consuming processes and compare the values with System Information. Hardware-reserved memory (365 MB) explains why Windows shows about 7.6 GB usable from 8.0 GB installed.
+At the screenshot time, memory use was around 68–70%, with more than 2 GB available. Chrome was the largest visible memory consumer in the submitted Processes screenshot. The screenshots do not establish a RAM shortage. Hardware-reserved memory (365 MB) explains why Windows shows about 7.6 GB usable from 8.0 GB installed.
 
 ## Troubleshooting / Interpretation Notes
 
