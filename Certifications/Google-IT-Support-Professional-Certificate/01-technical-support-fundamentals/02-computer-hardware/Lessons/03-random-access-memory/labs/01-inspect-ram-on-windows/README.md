@@ -7,7 +7,7 @@
 
 | Item | Details |
 |---|---|
-| Status | In Progress — awaiting learner inspection |
+| Status | In Progress — Part A captured; Parts B and C pending |
 | Category | Computer Hardware / Memory |
 | Environment | Windows PC or laptop |
 | Tools | Task Manager, Resource Monitor, System Information (msinfo32) |
@@ -67,20 +67,33 @@ Inspect RAM details using Windows tools, identify applications using the most me
 
 ## Actual Results
 
-**Pending learner inspection.** Fill this table after the Windows screenshots/results are reviewed.
+**Part A captured from the submitted Task Manager → Performance → Memory screenshot on December 18, 2026.** Parts B and C remain pending.
 
 | Field | Actual result |
 |---|---|
-| Installed / total memory | Pending |
-| In use | Pending |
-| Available | Pending |
-| Speed | Pending |
-| Slots used | Pending / not displayed |
-| Form factor | Pending / not displayed |
-| Hardware reserved | Pending / not displayed |
-| Top memory-consuming processes | Pending |
-| System Information — Installed Physical Memory | Pending |
-| System Information — Total Physical Memory | Pending |
+| Installed / total memory | 8.0 GB installed; 7.6 GB shown as usable by Windows in Task Manager |
+| In use | 5.1 GB (306 MB compressed); overview shows approximately 5.2 / 7.6 GB (68%) |
+| Available | 2.5 GB |
+| Speed | 2133 MHz |
+| Slots used | 1 of 2 |
+| Form factor | SO-DIMM |
+| Hardware reserved | 365 MB |
+| Top memory-consuming processes | Pending — Part B not yet performed |
+| System Information — Installed Physical Memory | Pending — Part C not yet performed |
+| System Information — Total Physical Memory | Pending — Part C not yet performed |
+
+### Additional values visible in Task Manager
+
+| Field | Observed result | Interpretation |
+|---|---|---|
+| Committed | 6.5 / 11.9 GB | Current committed memory compared with the commit limit; this is not the same as physical RAM in use. |
+| Cached | 1.8 GB | Cached memory that Windows can generally repurpose as needed; it should not be treated as a separate installed RAM capacity. |
+| Paged pool | 329 MB | Kernel memory that can be paged out when appropriate. |
+| Non-paged pool | 687 MB | Kernel memory that must remain resident in physical memory. |
+
+### Initial interpretation
+
+At the screenshot time, memory use was around 68% and 2.5 GB was available. This single snapshot does not prove a RAM shortage or justify an upgrade. We still need to identify the top memory-consuming processes and compare the values with System Information. Hardware-reserved memory (365 MB) explains why Windows shows about 7.6 GB usable from 8.0 GB installed.
 
 ## Troubleshooting / Interpretation Notes
 
@@ -93,7 +106,7 @@ Inspect RAM details using Windows tools, identify applications using the most me
 
 ## Verification
 
-- [ ] Captured Task Manager → Performance → Memory values.
+- [x] Captured Task Manager → Performance → Memory values.
 - [ ] Identified the highest memory-consuming processes.
 - [ ] Recorded System Information memory values.
 - [ ] Compared installed and system-reported memory.
@@ -108,10 +121,10 @@ Inspect RAM details using Windows tools, identify applications using the most me
 
 | Field | Result |
 |---|---|
-| Status | In Progress |
-| Date | Pending |
+| Status | In Progress — Part A completed; Parts B and C pending |
+| Date | December 18, 2026 (Part A) |
 | Tools used | Task Manager, Resource Monitor, System Information |
-| Actual results | Pending |
+| Actual results | 8.0 GB installed; 7.6 GB usable; 5.1 GB in use; 2.5 GB available; 2133 MHz; 1 of 2 slots; SO-DIMM; 365 MB hardware reserved |
 | Evidence | Do not upload screenshots containing personal identifiers; record verified technical values instead. |
 
 ---
