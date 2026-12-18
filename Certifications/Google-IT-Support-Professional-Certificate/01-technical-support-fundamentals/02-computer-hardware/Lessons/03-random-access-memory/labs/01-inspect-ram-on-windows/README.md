@@ -7,7 +7,7 @@
 
 | Item | Details |
 |---|---|
-| Status | In Progress — Part A captured; Parts B and C pending |
+| Status | In Progress — Parts A and B captured; Part C pending |
 | Category | Computer Hardware / Memory |
 | Environment | Windows PC or laptop |
 | Tools | Task Manager, Resource Monitor, System Information (msinfo32) |
@@ -67,7 +67,7 @@ Inspect RAM details using Windows tools, identify applications using the most me
 
 ## Actual Results
 
-**Part A captured from the submitted Task Manager → Performance → Memory screenshot on December 18, 2026.** Parts B and C remain pending.
+**Parts A and B captured from the submitted Task Manager screenshots on December 18, 2026.** Part C remains pending.
 
 | Field | Actual result |
 |---|---|
@@ -78,9 +78,15 @@ Inspect RAM details using Windows tools, identify applications using the most me
 | Slots used | 1 of 2 |
 | Form factor | SO-DIMM |
 | Hardware reserved | 365 MB |
-| Top memory-consuming processes | Pending — Part B not yet performed |
+| Top memory-consuming processes | Google Chrome (18 processes): 1,306.4 MB; ServiceShell: 68.4 MB; Dell Instrumentation: 58.8 MB; Task Manager: 27.6 MB; Dell.CoreServices.Client: 23.2 MB; Windows Explorer: 22.1 MB; Service Host: Clipboard User Service: 17.2 MB; Service Host: Diagnostic Policy: 17.2 MB; Dell Data Manager: 15.7 MB; DSAService (32 bit): 15.7 MB |
 | System Information — Installed Physical Memory | Pending — Part C not yet performed |
 | System Information — Total Physical Memory | Pending — Part C not yet performed |
+
+### Part B — Top memory consumers observed in Task Manager
+
+The submitted **Processes** screenshot showed approximately **70% Memory usage** at capture time. The Memory column was sorted in descending order. Google Chrome was the largest visible consumer at 1,306.4 MB across a grouped entry showing 18 processes. Chrome uses a multi-process architecture; the grouped count does not mean 18 separate applications are open. The remaining visible processes each used substantially less memory.
+
+This snapshot alone does not establish a fault or prove that the device needs a RAM upgrade. Browser tabs, extensions, and websites can affect Chrome's memory use. No processes were ended and no settings were changed.
 
 ### Additional values visible in Task Manager
 
@@ -107,7 +113,7 @@ At the screenshot time, memory use was around 68% and 2.5 GB was available. This
 ## Verification
 
 - [x] Captured Task Manager → Performance → Memory values.
-- [ ] Identified the highest memory-consuming processes.
+- [x] Identified the highest visible memory-consuming processes from the Processes tab.
 - [ ] Recorded System Information memory values.
 - [ ] Compared installed and system-reported memory.
 - [ ] Considered CPU and Disk usage before recommending an upgrade.
@@ -121,10 +127,10 @@ At the screenshot time, memory use was around 68% and 2.5 GB was available. This
 
 | Field | Result |
 |---|---|
-| Status | In Progress — Part A completed; Parts B and C pending |
-| Date | December 18, 2026 (Part A) |
+| Status | In Progress — Parts A and B completed; Part C pending |
+| Date | December 18, 2026 (Parts A and B) |
 | Tools used | Task Manager, Resource Monitor, System Information |
-| Actual results | 8.0 GB installed; 7.6 GB usable; 5.1 GB in use; 2.5 GB available; 2133 MHz; 1 of 2 slots; SO-DIMM; 365 MB hardware reserved |
+| Actual results | Part A: 8.0 GB installed; 7.6 GB usable; 5.1 GB in use; 2.5 GB available; 2133 MHz; 1 of 2 slots; SO-DIMM; 365 MB hardware reserved. Part B: Chrome 1,306.4 MB (18 processes); next visible: ServiceShell 68.4 MB and Dell Instrumentation 58.8 MB; Memory usage approximately 70% at capture time. |
 | Evidence | Do not upload screenshots containing personal identifiers; record verified technical values instead. |
 
 ---
