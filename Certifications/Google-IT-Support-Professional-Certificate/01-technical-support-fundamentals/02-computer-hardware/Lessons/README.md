@@ -4,4 +4,5 @@ Lessons are added in original Coursera order as each lesson is reviewed. Each le
 
 - [Lesson 01 — CPU Cache and Overclocking](./01-cpu-cache-and-overclocking/README.md) — Reviewed; explanation, interview questions, quiz, and supplementary lab documented.
 - [Lesson 02 — Central Processing Unit (CPU)](./02-central-processing-unit/README.md) — **Completed:** explanation, interview questions, quiz, and supplementary CPU specifications lab documented.
+- [Lesson 03 — Random Access Memory (RAM)](./03-random-access-memory/README.md) — **In Progress:** lesson materials prepared; practical RAM inspection awaits execution.
 
