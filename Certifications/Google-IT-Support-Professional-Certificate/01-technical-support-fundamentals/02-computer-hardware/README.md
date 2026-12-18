@@ -1,7 +1,7 @@
 # Unit 02 — Computer Hardware
 
 **Course:** Technical Support Fundamentals  
-**Unit status:** In Progress — Lessons 01 and 02 completed; Lesson 03 RAM and Lesson 04 Motherboard study tracks are in progress. The RAM inspection lab and motherboard layout lab have been completed.
+**Unit status:** In Progress — Lessons 01 and 02 completed; Lesson 03 RAM, Lesson 04 Motherboard, and Lesson 05 Storage Devices remain in progress. The RAM inspection, motherboard layout, and Windows storage inspection supplementary labs have been completed.
 
 ## Unit Overview
 
@@ -13,6 +13,7 @@ CPU, RAM, motherboard, storage, power supply, ports, cables, BIOS/UEFI, safe har
 - [Lesson 02 — Central Processing Unit (CPU)](./Lessons/02-central-processing-unit/README.md) — **Completed:** explanation, interview questions, quiz, and supplementary CPU specification/compatibility lab.
 - [Lesson 03 — Random Access Memory (RAM)](./Lessons/03-random-access-memory/README.md) — **In Progress:** lesson materials prepared; supplementary RAM inspection lab completed.
 - [Lesson 04 — Motherboard](./Lessons/04-motherboard/README.md) — **In Progress:** explanation, interview, and quiz materials published and awaiting learner review; supplementary motherboard layout lab completed.
+- [Lesson 05 — Storage Devices](./Lessons/05-storage-devices/README.md) — **In Progress:** supplementary Windows storage inspection lab completed; remaining lesson study materials and review are tracked separately.
 
 ## Practical Labs
 
@@ -36,29 +37,32 @@ These resources are organized separately from lesson-level explanation and lab r
 
 ## Standard Structure
 
-```text
+\`\`\`text
 02-computer-hardware/
 ├── README.md
 ├── Lessons/
 │   ├── 01-cpu-cache-and-overclocking/
 │   ├── 02-central-processing-unit/
 │   ├── 03-random-access-memory/
-│   └── 04-motherboard/
+│   ├── 04-motherboard/
+│   │   ├── README.md
+│   │   ├── Explanation/README.md
+│   │   ├── Interview-Questions/README.md
+│   │   ├── Quiz-and-Knowledge-Check/README.md
+│   │   ├── Assets/
+│   │   │   └── latitude-5580-motherboard-layout-schematic.svg
+│   │   └── labs/
+│   │       ├── Assets/
+│   │       │   └── latitude-5580-motherboard-layout-schematic.svg
+│   │       └── 01-inspect-motherboard-layout/README.md
+│   └── 05-storage-devices/
 │       ├── README.md
-│       ├── Explanation/README.md
-│       ├── Interview-Questions/README.md
-│       ├── Quiz-and-Knowledge-Check/README.md
-│       ├── Assets/
-│       │   └── latitude-5580-motherboard-layout-schematic.svg
 │       └── labs/
-│           ├── Assets/
-│           │   └── latitude-5580-motherboard-layout-schematic.svg
-│           └── 01-inspect-motherboard-layout/
-│               └── README.md
+│           └── 01-inspect-storage-on-windows/README.md
 ├── Resources/
 ├── Scripts/   (when applicable)
 └── Projects/ (when applicable)
-```
+\`\`\`
 
 ## Study Reference
 
