@@ -6,12 +6,15 @@
 <rect x="330" y="285" width="220" height="215" rx="16" fill="#b8c5c0" stroke="#e6ece9" stroke-width="5"/>
 <text x="440" y="390" font-family="Arial" font-size="24" font-weight="bold" text-anchor="middle" fill="#1a2924">CPU SOCKET</text>
 <text x="440" y="420" font-family="Arial" font-size="16" text-anchor="middle" fill="#1a2924">AM5</text>
-<rect x="580" y="245" width="40" height="350" rx="7" fill="#a9b4b0" stroke="#e9efec" stroke-width="3"/>
-<rect x="630" y="245" width="40" height="350" rx="7" fill="#a9b4b0" stroke="#e9efec" stroke-width="3"/>
-<rect x="680" y="245" width="25" height="350" rx="5" fill="#a9b4b0"/>
-<text x="635" y="220" font-family="Arial" font-size="17" font-weight="bold" text-anchor="middle" fill="#fff">4 DIMM SLOTS</text>
-<text x="600" y="620" font-family="Arial" font-size="13" text-anchor="middle" fill="#fff">RAM</text>
-<text x="650" y="620" font-family="Arial" font-size="13" text-anchor="middle" fill="#fff">RAM</text>
+<text x="630" y="220" font-family="Arial" font-size="17" font-weight="bold" text-anchor="middle" fill="#fff">DIMM SLOTS</text>
+<rect x="555" y="245" width="28" height="350" rx="5" fill="#a9b4b0" stroke="#e9efec" stroke-width="2"/>
+<rect x="592" y="245" width="28" height="350" rx="5" fill="#a9b4b0" stroke="#e9efec" stroke-width="2"/>
+<rect x="629" y="245" width="28" height="350" rx="5" fill="#a9b4b0" stroke="#e9efec" stroke-width="2"/>
+<rect x="666" y="245" width="28" height="350" rx="5" fill="#a9b4b0" stroke="#e9efec" stroke-width="2"/>
+<text x="569" y="615" font-family="Arial" font-size="12" text-anchor="middle" fill="#fff">A1</text>
+<text x="606" y="615" font-family="Arial" font-size="12" text-anchor="middle" fill="#fff">A2</text>
+<text x="643" y="615" font-family="Arial" font-size="12" text-anchor="middle" fill="#fff">B1</text>
+<text x="680" y="615" font-family="Arial" font-size="12" text-anchor="middle" fill="#fff">B2</text>
 <rect x="205" y="150" width="110" height="32" rx="6" fill="#e8b85c"/><text x="260" y="172" font-family="Arial" font-size="15" font-weight="bold" text-anchor="middle" fill="#172033">CPU_PWR1</text>
 <rect x="205" y="190" width="110" height="32" rx="6" fill="#e8b85c"/><text x="260" y="212" font-family="Arial" font-size="15" font-weight="bold" text-anchor="middle" fill="#172033">CPU_PWR2</text>
 <rect x="350" y="135" width="115" height="28" rx="6" fill="#83c7e8"/><text x="407" y="154" font-family="Arial" font-size="14" font-weight="bold" text-anchor="middle" fill="#142033">CPU_FAN1</text>
