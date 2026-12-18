@@ -1,7 +1,7 @@
 # Unit 02 — Computer Hardware
 
 **Course:** Technical Support Fundamentals  
-**Unit status:** Planned — review and practical documentation will be added in course order.
+**Unit status:** In Progress — Lesson 01 reviewed and its supplementary CPU inspection lab completed.
 
 ## Unit Overview
 
@@ -9,11 +9,13 @@ CPU, RAM, motherboard, storage, power supply, ports, cables, BIOS/UEFI, safe har
 
 ## Lesson Index
 
-Lesson folders will be added in the original course order as the unit is reviewed. Each lesson will have its own README and any related labs.
+Lesson folders are added in the original course order as each lesson is reviewed.
+
+- [Lesson 01 — CPU Cache and Overclocking](./Lessons/01-cpu-cache-and-overclocking/README.md) — Reviewed; supplementary CPU inspection lab completed.
 
 ## Practical Labs
 
-Each lab will be stored inside the lesson it supports. A lab is marked Completed only after execution and verification.
+Each lab is stored inside the lesson it supports. A lab is marked Completed only after execution and verification.
 
 ## Scripts
 
