@@ -1,7 +1,7 @@
 # Unit 02 — Computer Hardware
 
 **Course:** Technical Support Fundamentals  
-**Unit status:** In Progress — GitHub portfolio numbering follows the user's agreed sequence; some original Coursera lessons are intentionally skipped. Lessons 01 and 02 completed; earlier lessons 03–08 are being studied or reviewed. Supplementary labs have been completed for RAM inspection, motherboard layout, Windows storage inspection, capacity conversion, PSU specification reading, port identification, and PC assembly planning.
+**Unit status:** In Progress — GitHub portfolio numbering follows the user's agreed sequence; some original Coursera lessons are intentionally skipped. Lessons 01 and 02 completed; earlier lessons 03–08 are being studied or reviewed. Supplementary labs have been completed for RAM inspection, motherboard layout, Windows storage inspection, capacity conversion, PSU specification reading, port identification, and PC assembly planning/mapping.
 
 ## Unit Overview
 
@@ -20,10 +20,11 @@ CPU, RAM, motherboard, storage, data storage measurements, power supply, mobile 
 - [Lesson 09 — Peripherals and Ports](./Lessons/09-peripherals-and-ports/README.md) — Learning package published; supplementary port-identification lab completed and approved.
 - [Lesson 10 — BIOS and UEFI](./Lessons/10-bios-and-uefi/README.md) — Explanation, interview questions, and quiz documented; read-only lab partially performed and paused. Windows-side Legacy/MBR findings and MBR2GPT validation failure recorded; firmware inspection remains pending.
 - [Lesson 11 — PC Assembly Planning and Component Inspection](./Lessons/11-pc-assembly-planning-and-component-inspection/README.md) — Virtual planning and video-review lab completed; no physical assembly or first-boot test performed.
+- [Lesson 12 — Component and Cable Mapping: RAM, Storage, Fans and PSU](./Lessons/12-component-and-cable-mapping/README.md) — Virtual planning and guided-review lab completed; no physical assembly or first-boot test performed.
 
 ## Practical Labs
 
-Each lab is stored inside the lesson it supports. A lab is marked Completed only after execution and verification. Supplementary labs are not represented as official Coursera labs. Not every lesson requires a separate lab; scenario-based practice may be more appropriate.
+Each lab is stored inside the lesson it supports. A lab is marked Completed only after execution and verification within its stated scope. Virtual planning labs are explicitly distinguished from physical assembly and hardware testing. Supplementary labs are not represented as official Coursera labs. Not every lesson requires a separate practical lab; scenario-based practice may be more appropriate.
 
 ## Scripts
 
@@ -57,12 +58,14 @@ These resources are organized separately from lesson-level explanation and lab r
 │   ├── 08-mobile-devices/
 │   ├── 09-peripherals-and-ports/
 │   ├── 10-bios-and-uefi/
-│   └── 11-pc-assembly-planning-and-component-inspection/
+│   ├── 11-pc-assembly-planning-and-component-inspection/
+│   └── 12-component-and-cable-mapping/
 │       ├── README.md
 │       ├── Explanation/README.md
 │       ├── Interview-Questions/README.md
 │       ├── Quiz-and-Knowledge-Check/README.md
-│       └── labs/01-assembly-planning-and-component-inspection/README.md
+│       ├── Resources/msi-pro-b650-s-wifi-connector-map.svg
+│       └── labs/01-component-and-cable-mapping/README.md
 ├── Resources/
 ├── Scripts/   (when applicable)
 └── Projects/ (when applicable)
