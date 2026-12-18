@@ -150,7 +150,7 @@ The 12V-2x6-to-dual-6+2 cable provides two 6+2 GPU-side connectors. The PSU also
 | Connector type | Required by selected example | PSU provides | Result |
 |---|---:|---:|---|
 | ATX motherboard 24-pin | 1 | 1 | Available |
-| CPU EPS 8-pin (4+4) | 2 | 2 | Available |
+| CPU EPS 8-pin (4+4) | Motherboard exposes 2 sockets; check manual for the required population | 2 | Both available on paper |
 | GPU PCIe 8-pin | 1 if using NVIDIA's adapter method | 3 × 6+2 connectors listed | Available |
 | GPU PCIe Gen 5 / 12V-2x6 | Alternative GPU connection | 1 native 12V-2x6 cable rated up to 600W | Available |
 | SATA Power | 2 | 6 | Available |
@@ -159,7 +159,7 @@ The 12V-2x6-to-dual-6+2 cable provides two 6+2 GPU-side connectors. The PSU also
 
 The MSI PRO B650-S WIFI has two CPU 8-pin power connectors. Corsair lists two separate EPS / ATX12V 8-pin (4+4) cables.
 
-The cable count therefore matches the motherboard's two CPU power connectors on paper.
+The PSU provides two EPS 4+4 cables, matching the motherboard's two CPU power sockets in connector availability. The exact motherboard manual and CPU configuration determine whether both sockets must be populated; do not assume both are mandatory solely because they are present.
 
 ### GPU Connector Check
 
